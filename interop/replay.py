@@ -21,7 +21,7 @@ import tifffile
 from scroll_relink import segments, check, bend, transform_file, catalog, register, volumes
 from scrollphase.model import Transfer
 from scroll1447.volumes import Volume
-from relink import for_carry, carry_metadata, B, C, MODEL_HASH
+from relink import for_carry, carry_mesh, B, C, MODEL_HASH
 
 
 REV = "8f84ca91150cd7cf9eed69a6edddf4a14f742add"
@@ -122,7 +122,6 @@ def three_views(reader, target, points, tr):
 
 def test_grid(stamp, src, dst, tr, reverse, pts, meta, out):
     good = np.isfinite(pts).all(axis=-1)
-    metadata = carry_metadata(meta, tr)
     start = perf_counter()
     placed = segments.carry(pts, tr)
     elapsed = perf_counter() - start
@@ -139,7 +138,7 @@ def test_grid(stamp, src, dst, tr, reverse, pts, meta, out):
     require(rt["maximum"] < .0001, "Floating-point round trip failed")
     folder = out / f"{stamp}-on-{dst}-{SUFFIX[dst]}.tifxyz"
     require(not folder.exists(), "Output already exists")
-    segments.write(folder, placed, metadata)
+    carry_mesh(pts, meta, tr, folder)
     written = np.stack([tifffile.imread(folder / (k + ".tif"), maxworkers=1) for k in "xyz"], axis=-1)
     written_meta = json.loads((folder / "meta.json").read_bytes())
     require(written_meta["volume_id"] == dst and written_meta["uuid"] == folder.name and

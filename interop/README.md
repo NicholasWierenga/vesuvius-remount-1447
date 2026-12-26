@@ -28,20 +28,23 @@ np.testing.assert_allclose(points_b_again, points_b, rtol=0, atol=2e-5)
 
 The first C point should be about **[9566.1395, 5356.0204, 2331.5494]** in ZYX. A mesh uses the same call with shape row × column × 3. The object's `backward` method is B → C for this example because upstream defines a transform from moving volume to fixed volume, while its [carry function](https://github.com/milosontheGIT/scroll-relink/blob/8f84ca91150cd7cf9eed69a6edddf4a14f742add/scroll_relink/segments.py#L60-L65) sends fixed-volume points to the moving volume. Thus `bc.forward(points_c)` returns points in B. Prefer `segments.carry` with explicit source and target IDs.
 
-For an existing plain mesh in B with `points_zyx` and `meta`, validate the frame before moving coordinates and give the upstream writer a new directory.
+For an existing plain mesh in B with `points_zyx` and `meta`, use the checked mesh wrapper. Choose a new directory whose parent already exists.
 
 ```python
 from pathlib import Path
-from interop.relink import carry_metadata
+from interop.relink import carry_mesh
 
-target_meta = carry_metadata(meta, bc)
-moved = segments.carry(points_zyx, bc)
-out = Path("my-trace-on-20261223111419.tifxyz")
-out.mkdir(exist_ok=False)
-segments.write(out, moved, target_meta)
+out = Path("my-trace-on-20261223111419-8.139um.tifxyz")
+saved_meta = carry_mesh(points_zyx, meta, bc, out)
 ```
 
 This writer path preserves scroll-relink's **common UV raster**. The grid dimensions, holes and stored scale stay fixed so an existing UV pixel refers to the same grid position. For output at the new native physical pixel pitch, use ScrollPhase's native mesh command. The upstream writer rebuilds the bounding box and UUID. It treats nonpositive Z as missing. Use this example only with interior coordinates, plain XYZ planes and no separate mask or sidecars. No annotations, appearance data or arbitrary metadata are copied. The adapter accepts entirely NaN or entirely −1 triples as holes and returns NaN holes to the host. It rejects partial holes, nonfinite coordinates, out-of-bounds results and unsupported frame pairs. Array bounds alone cannot confirm papyrus support.
+
+### Before writing
+
+Supply a row × column × 3 numeric array with valid positive Z or explicit holes. The mesh must have at least one valid vertex. A declared volume ID, levels, pitch, bounding box and any recognized volume in the UUID must agree. For a volume hint in the output folder name use the complete `-on-VOLUME-PITCHum.tifxyz` suffix. Plain names without `-on-` are also allowed.
+
+`carry_mesh` checks shape and placement, invokes the upstream writer in a temporary directory, reads the four files back, and only then installs the completed directory. It rejects mask declarations and unrecognized fields. Inspect the source directory yourself for undeclared masks and sidecars because an in-memory array cannot identify them. The lower-level `segments.carry` and `segments.write` calls are upstream operations without these checks. An all-hole write through the upstream function alone can leave partial output.
 
 ## What was actually tested
 
