@@ -6,6 +6,8 @@ The two December volumes have different orientations and voxel sizes. A global r
 
 [Try a crop](USAGE.md) · [Use a mesh](COVERAGE.md) · [Full benchmark](presentation/EVIDENCE.md) · [Methods](METHODS.md) · [Reproduce](REPRODUCE.md) · [Data and rights](DATA.md)
 
+**Already using scroll-relink?** The [optional Python adapter](interop/README.md) lets its existing `segments.carry` function use the supplied B ↔ C field in either direction. It preserves the common UV raster. The adapter uses ZYX as expected by that package and works in memory. It cannot export the cubic field as a radial-spline JSON file.
+
 ![A low-contrast example, a large reduction in registration discrepancy and a case that favors the prior approach, on matched XY sections of PHerc. 1447.](sections/ct_sections.png)
 
 Each row compares the same section of the sharper reconstruction with the remount sampled using two maps. In the overlays, red is the remount and cyan is the source. Look along the dark band in the middle row. The last row illustrates the danger of judging a 3D match by one plane. [Section selection, other planes and a magnified profile](sections/README.md). Adapted from Vesuvius Challenge, ESRF and Biblioteca Nazionale di Napoli, [CC BY-NC 4.0](DATA.md).

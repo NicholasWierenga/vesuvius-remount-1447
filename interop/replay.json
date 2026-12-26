@@ -1,0 +1,413 @@
+{
+  "upstream_revision": "8f84ca91150cd7cf9eed69a6edddf4a14f742add",
+  "upstream_module_sha256": {
+    "segments.py": "52a268692cd293629968fbc277fa0f06c40b83b3d9d269918427b7dfb9ddf9b9",
+    "check.py": "b29d1f2592fb1aa4b708d5dd9235f3d27268ff63a114a1c112db98ae1cd3f410",
+    "bend.py": "11763095868eb2e97d0c61b6f219400c8d55abb4ffcc037777cc501ead039f12",
+    "transform_file.py": "f38e50d3405e5dcb0ebda871dbad06d01f91bd05f9bda94bafbb0aad8f648e65",
+    "catalog.py": "b52e8a798f633d60aad4bc5cefe43a4aa7cf38cd2ec0204ece804bb40ee1f785",
+    "register.py": "17bc745f5aa17160920da0032a12c484a2becb1b87767d0ef825e2c12a4cddc5",
+    "volumes.py": "4636e5d3d2d4f7f12367cff96c925423e09f65242e0037fe0ff97b6cdd49a54b"
+  },
+  "archive_sha256": {
+    "20261223155235": "c282c4cf58a33abe1325ce39fb423d5cd392e74603068db96ad95bf26b744da3",
+    "20261223111419": "4f825d8844be525b64c38007a868f46b194654459868462f69cd1a3aa9c98f54"
+  },
+  "model_sha256": "a365cd8d197cea88b0f6e28e57b6d4ee916dcb63b812972df32a11f5f98513e1",
+  "meshes": [
+    {
+      "segment": "20250702235910",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 14336,
+      "holes": 9802,
+      "map_seconds": 0.023366000037640333,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.8070054321029772e-08,
+        "p90": 2.2688878569637917e-07,
+        "maximum": 4.6760797972873825e-07
+      },
+      "written_round_trip": {
+        "median": 0.00029559458919604725,
+        "p90": 0.0004519214772879663,
+        "maximum": 0.0005551787847663335
+      },
+      "xyz_sha256": "4d91450dfc1b71672ddd1a26d22afb8b6593e5c8916ce3af188e68475a3a59da"
+    },
+    {
+      "segment": "20250703025628",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 23834,
+      "holes": 19831,
+      "map_seconds": 0.03691419959068298,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.3202752579214758e-07,
+        "p90": 9.283889476453912e-07,
+        "maximum": 1.2933692869228887e-06
+      },
+      "written_round_trip": {
+        "median": 0.00019419393101514145,
+        "p90": 0.0002691797808342489,
+        "maximum": 0.0003820069932227545
+      },
+      "xyz_sha256": "5a9ef54068827a0fd9cb9d0c2bec4d327143d7138ea18a6be18ebe14af518046"
+    },
+    {
+      "segment": "20250703034159",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 26908,
+      "holes": 20333,
+      "map_seconds": 0.035878300201147795,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.251191009894719e-07,
+        "p90": 5.034563536029574e-07,
+        "maximum": 1.0318211934865678e-06
+      },
+      "written_round_trip": {
+        "median": 0.00021050113886946403,
+        "p90": 0.00028628965893879915,
+        "maximum": 0.0003875896606627284
+      },
+      "xyz_sha256": "a5cd9bcd39db1d2d77782213277c081439036302bec63ee9650719c9243ccfa4"
+    },
+    {
+      "segment": "20260928183143",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 72034,
+      "holes": 20482,
+      "map_seconds": 0.08520330023020506,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.6279774049394414e-08,
+        "p90": 4.5818415745332815e-07,
+        "maximum": 9.336126711354215e-07
+      },
+      "written_round_trip": {
+        "median": 0.000296866671481588,
+        "p90": 0.0004524292599759068,
+        "maximum": 0.0005558150493789689
+      },
+      "xyz_sha256": "f0255eca8012fafcfc5884aa94875093dfbe2ee5780bfb4154269d30705b48fc"
+    },
+    {
+      "segment": "20260928183144",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 75181,
+      "holes": 21839,
+      "map_seconds": 0.08363980008289218,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.627977318774447e-08,
+        "p90": 4.583896221205473e-07,
+        "maximum": 9.322339804179867e-07
+      },
+      "written_round_trip": {
+        "median": 0.0002981220321685304,
+        "p90": 0.000452991786887295,
+        "maximum": 0.0005604254085551942
+      },
+      "xyz_sha256": "d4db040cabf2a89aba5818e1dee9e31670d2f07cea59d1ca838fc053b3718786"
+    },
+    {
+      "segment": "20260928183145",
+      "source": "20261223155235",
+      "destination": "20261223111419",
+      "valid": 79171,
+      "holes": 25073,
+      "map_seconds": 0.1071263998746872,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.6279774049394414e-08,
+        "p90": 4.609737161624403e-07,
+        "maximum": 9.336124420778726e-07
+      },
+      "written_round_trip": {
+        "median": 0.00029518992747514514,
+        "p90": 0.00045211227526385377,
+        "maximum": 0.0005604927835682596
+      },
+      "xyz_sha256": "e7f5b2a17ceedec32441f2baaadbe12a3abf18a6464434bff78db27a65524972"
+    },
+    {
+      "segment": "20250702235910",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 14336,
+      "holes": 9802,
+      "map_seconds": 0.0738094998523593,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.9802322443206464e-08,
+        "p90": 2.3888372979653915e-07,
+        "maximum": 4.951146785179949e-07
+      },
+      "written_round_trip": {
+        "median": 0.0003005511842581988,
+        "p90": 0.0004857215786932013,
+        "maximum": 0.0005822103499895338
+      },
+      "xyz_sha256": "61ff2a6d8ffd830396940fba940877c2d980e1e005ad4a4008c72cc4fcefb134"
+    },
+    {
+      "segment": "20250703025628",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 23834,
+      "holes": 19831,
+      "map_seconds": 0.11840330017730594,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.457562461863554e-07,
+        "p90": 9.902265102838322e-07,
+        "maximum": 1.3953089607619793e-06
+      },
+      "written_round_trip": {
+        "median": 0.0002036480881054593,
+        "p90": 0.00029995402763739433,
+        "maximum": 0.0004270754540787395
+      },
+      "xyz_sha256": "c8e10ea85330b97df1b48c2a174eb9b0d1239d2593295cdeb8e657e18c3e119c"
+    },
+    {
+      "segment": "20250703034159",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 26908,
+      "holes": 20333,
+      "map_seconds": 0.1239419998601079,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 2.384185791015625e-07,
+        "p90": 5.331201499700045e-07,
+        "maximum": 1.092571582753063e-06
+      },
+      "written_round_trip": {
+        "median": 0.00019011700436541917,
+        "p90": 0.0002784027651971826,
+        "maximum": 0.00042247769371369406
+      },
+      "xyz_sha256": "23213d40de5e9e4bc367a3408b453f4d49cf8ff7f15d710f6d83c84dfad7db6c"
+    },
+    {
+      "segment": "20260928183143",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 72034,
+      "holes": 20482,
+      "map_seconds": 0.3268305999226868,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.960464477539063e-08,
+        "p90": 4.852041182023933e-07,
+        "maximum": 9.870835298074002e-07
+      },
+      "written_round_trip": {
+        "median": 0.0002995897370920163,
+        "p90": 0.0004870660609161997,
+        "maximum": 0.0006083659024086829
+      },
+      "xyz_sha256": "773c28fbc9ec4626e346f24cb7ebec793a77f19246e401e1aaebf93d23ef552e"
+    },
+    {
+      "segment": "20260928183144",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 75181,
+      "holes": 21839,
+      "map_seconds": 0.3259322000667453,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.960464477539063e-08,
+        "p90": 4.860612243855388e-07,
+        "maximum": 9.88543527759432e-07
+      },
+      "written_round_trip": {
+        "median": 0.000299387077134634,
+        "p90": 0.00048735005649408106,
+        "maximum": 0.0006084600199622513
+      },
+      "xyz_sha256": "b51c2de4f729220bad1572b81871f0d9c0914128f504659fa6ec54fafa0b4db0"
+    },
+    {
+      "segment": "20260928183145",
+      "source": "20261223111419",
+      "destination": "20261223155235",
+      "valid": 79171,
+      "holes": 25073,
+      "map_seconds": 0.3913409998640418,
+      "consumer_vs_direct": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "round_trip": {
+        "median": 5.960464477539063e-08,
+        "p90": 4.887934319516096e-07,
+        "maximum": 9.88543527759432e-07
+      },
+      "written_round_trip": {
+        "median": 0.0002990228707824112,
+        "p90": 0.0004886541593493543,
+        "maximum": 0.0006074040015489679
+      },
+      "xyz_sha256": "b650a714e999d2d101f6ead3598b3e85f3d8ae2f9de1bf031615d1b0c04f800a"
+    }
+  ],
+  "views": {
+    "20261223155235": {
+      "shape": [
+        61,
+        61
+      ],
+      "unchanged_positive_overlap": 0,
+      "unchanged_r": null,
+      "carried_positive_overlap": 3721,
+      "carried_r": 0.9081901781949007,
+      "display_sha256": {
+        "source": "0511f176c1b7926c7f2bed68f6c90df1ec197a142be2f71980c6e0422e326589",
+        "unchanged": "cc70ae9a005438908b9a1a0192244687c7173299745fd1513fb289ba3fea7e31",
+        "carried": "2c10676ac3b9f6ae76f579eae5a0db22a56a3f03c5dda7995c5a43d8d0537965"
+      }
+    },
+    "20261223111419": {
+      "shape": [
+        64,
+        64
+      ],
+      "unchanged_positive_overlap": 0,
+      "unchanged_r": null,
+      "carried_positive_overlap": 4096,
+      "carried_r": 0.9057428006629161,
+      "display_sha256": {
+        "source": "7e48104097585955e4cd29634106ac97d7c376587e30103ea70466e5f7f2cdf5",
+        "unchanged": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "carried": "be1529eabdfa1e80936be9e4430a5458c53431dc5692cca1471d5e2f175313da"
+      }
+    }
+  },
+  "fit_round_trip": {
+    "20261223155235": 9.006692694175459e-07,
+    "20261223111419": 5.960464477547736e-07
+  },
+  "sites": [
+    {
+      "split": "eval",
+      "accepted": 319,
+      "C_discrepancy": {
+        "median": 0.20261243098130283,
+        "p90": 0.646667477728402,
+        "maximum": 1.9157404719915319
+      },
+      "maximum_change_in_recorded_C_discrepancy": 0.0,
+      "reverse_vs_direct_B": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      }
+    },
+    {
+      "split": "reserve",
+      "accepted": 175,
+      "C_discrepancy": {
+        "median": 0.2120792108881776,
+        "p90": 0.48283391706139545,
+        "maximum": 1.0123881313562706
+      },
+      "maximum_change_in_recorded_C_discrepancy": 0.0,
+      "reverse_vs_direct_B": {
+        "median": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      }
+    }
+  ],
+  "blocks": {
+    "20261223155235": {
+      "193_47_79.bin": "428148a84d18b97b3d0909016b27a2512a26ac9c07e2edb3b271ed7187c41c3a",
+      "193_47_80.bin": "3ad8e1017f946a4d9afe3e5eaeb51b8a526b95d138b488a11235244f0ad1b0d3",
+      "193_48_79.bin": "8693df8569daf4fe786e6bdac410bcc491a8ce2532da42dc424b83b2f91fd95a",
+      "193_48_80.bin": "44a9d6ae4f17bb97c346ed29bbdb666dbe12c4d06df8f076859d2299725c124c",
+      "194_47_79.bin": "c0ae715808cb143267b6b73362f05e33ccf2b642530ab8ff44f9c49a6f67aa3a",
+      "194_47_80.bin": "460529d28cbfbda913888968ecd6f42a2b23d1643a4a7446b3799ff7ad894269",
+      "194_48_79.bin": "d0adcee511eb6556779458ee64b4f577f6c6a05484c5188031fdc417fc4f98a4",
+      "194_48_80.bin": "0d9b1802d50b82b978e138068ffb2085f6ae8b09c3547fd58ce8000c0930a7f1",
+      "195_47_79.bin": "874969bde0e37dc35b4afde1ab0ebf82e8a4365beb3c12d6e3314f83a8de2dbc",
+      "195_47_80.bin": "72652b86e88f829f990f0adafa7832661b713f20a81e1e2e861815ca86f9b419",
+      "195_48_79.bin": "5441cb1aa7981095867ed2f5f24351cfdd58deb12fe153c79bd3a546c25d35fe",
+      "195_48_80.bin": "f8f1dad308ca6ec9ce428af1fc6e8401798487d1a1b0a4088fa49a8a3b6c781c",
+      "189_92_55.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "189_92_56.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "190_92_55.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "190_92_56.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+    },
+    "20261223111419": {
+      "193_47_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "193_47_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "193_48_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "193_48_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "194_47_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "194_47_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "194_48_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "194_48_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "195_47_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "195_47_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "195_48_79.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "195_48_80.bin": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "189_92_55.bin": "5888a0e23172cd65fd90a8150734c97affbcf473cb35da35ee8ed2bd3b5336b1",
+      "189_92_56.bin": "29473ee17288dcc26b55453c216ed64946ff2c0636c935d9137438d777e2d154",
+      "190_92_55.bin": "569579bfcdf90fd746f0faf4f5a1bbd2e9d004c4e798823d2b36bbdac488355d",
+      "190_92_56.bin": "ed23f7f75e42232d5ba97765df122e7fa9fd47ea8402379f2f92999f0349c8d9"
+    }
+  }
+}
