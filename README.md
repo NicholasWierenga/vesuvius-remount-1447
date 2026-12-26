@@ -4,6 +4,8 @@
 
 The two December volumes have different orientations and voxel sizes. A global rotation and scale cannot account for all the local displacement. Remount 1447 fits **4,429 direct local correspondences** between the sharper reconstruction and the remount. Researchers with meshes on the original reconstruction can use an extra stage to keep their existing coordinates.
 
+**76% fewer discrepancies over one voxel.** In a retrospective comparison, we kept scroll-relink's fitting algorithm unchanged and replaced its 216 landmark pairs with Remount's 4,429. Across 494 accepted evaluation and reserve locations, the number of points more than one destination voxel from the automated CT reference fell [from 55 to 13](fairfit/evidence/performance.csv).
+
 [Try a crop](USAGE.md) · [Use a mesh](COVERAGE.md) · [Full benchmark](presentation/EVIDENCE.md) · [Methods](METHODS.md) · [Reproduce](REPRODUCE.md) · [Data and rights](DATA.md)
 
 **Already using scroll-relink?** Choose between two workflows. The [Python adapter](interop/README.md) uses the supplied Remount field with `segments.carry` in either direction. The [native fitting example](fairfit/README.md) uses the 4,429 correspondences to make a new two-way `transform.json` with scroll-relink's own fitter. Neither operation needs a CT download. They apply different interpolations to the same calibration.
