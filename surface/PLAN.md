@@ -1,0 +1,19 @@
+# Do transferred surfaces need another shift along the local normal?
+
+Protocol for a follow-up, locked after the general block scores and before loading this panel's profiles, 26 December 2026 UTC. This is a check on real mesh vertices from the original 116 keV volume A. It is separate from the earlier grid and FFT tests. The question is operational. After transferring a vertex to the 99 keV scan C, how far along the local sheet normal would we have to move it to line up the CT intensity profile?
+
+## Geometric design
+
+Use the six actual source grids in `reproduce_meshes.py`. Take interior vertices with four valid neighbors and a well-defined cross product. In A, split space into 256-voxel cubes and use only odd parity of the sum of cube indices, keeping at least 16 voxels from a cube boundary. Even cubes are reserved for a separate image study. Use the mean of the two prior A → C predictions for the approximate center. Obtain B block locations using HARMOS. Exclude all blocks in `sites.json` in A, B and C and all relevant B and C blocks in `extra.json`. Candidate scores play no role in sampling.
+
+Require the complete profile footprint to fit a native 64³ A block and a native 64³ C block, including interpolation. Draw up to 128 centers per segment by a seeded permutation (seed 1447), in round-robin segment order, at most one center per 256³ A cube across the entire panel. No tuning of reference quality or model variants on this panel. Keep the manifest even for missing or unusable references. This spatial sample favors continuous interior grids and excludes borders, extreme tilts and parts of well-sampled regions. It does not remove every possible prior dependence or turn overlapping traces into independent specimens.
+
+## Normal estimate
+
+At each center, the oriented cross product of the column and row differences gives the unit normal in A. Sample a 3 × 3 bundle of rays with tangent offsets −2, 0, 2 A voxels. Use 41 depths from −10 to +10 A voxels in half-voxel steps. Use the linear part of the public ckchmod A → C transform to orient and scale the same offsets around the averaged approximate center. The target direction is the unit normal to the transformed tangents. Test C positions equally spaced from −4 to +4 C voxels along that direction in quarter-voxel steps. Trilinear interpolation, no clipping of missing values. Average each bundle over the nine rays. Maximize normalized Pearson correlation of the 41 samples using sub-step quadratic refinement around an interior peak.
+
+A reference requires nonzero samples at every location, standard deviation at least 3 on both mean profiles at the peak, a peak of at least 0.60, an interior maximum, and a drop of at least 0.03 to alternatives at least two C voxels away. Retain the reason for every failure. This is a constrained one-dimensional signal match. The reference shares the prior starting center and is more likely to find peaks near it. It is neither a physical landmark nor a test for jumping to another sheet.
+
+## Endpoints
+
+Compare absolute residual in C voxels, the distance between the measured peak shift and the dot product of the unit target normal with each predicted displacement from the starting center. Compare the supplied A → C route to the published-map mean (primary), both published components and HARMOS A → B followed by this B → C map. Report median, 90th percentile, number above half a voxel, paired wins and losses, and counts for every segment. Report raw profile correlation at the predicted shift by interpolation within the searched range, tallying out-of-range cases separately. Do not clip or drop an out-of-range map's normal residual. Inspect exact center placement on a deterministic representative case and an adverse case if available. Never use these data for refitting.

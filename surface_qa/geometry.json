@@ -1,0 +1,92 @@
+{
+  "points": 527,
+  "counts": {
+    "20250702235910-auto_grown_20250702235910292": {
+      "interior": 13375,
+      "eligible": 736,
+      "chosen": 42
+    },
+    "20250703025628-auto_grown_20250703025628283": {
+      "interior": 22344,
+      "eligible": 1267,
+      "chosen": 102
+    },
+    "20250703034159-auto_grown_20250703034159599": {
+      "interior": 25170,
+      "eligible": 1461,
+      "chosen": 106
+    },
+    "20260928183143-w058": {
+      "interior": 70867,
+      "eligible": 3687,
+      "chosen": 98
+    },
+    "20260928183144-w060": {
+      "interior": 73963,
+      "eligible": 3929,
+      "chosen": 87
+    },
+    "20260928183145-w062": {
+      "interior": 77893,
+      "eligible": 4248,
+      "chosen": 92
+    }
+  },
+  "selection_replay_max_abs": {
+    "source": 0.0,
+    "col": 0.0,
+    "ortho": 3.3306690738754696e-16,
+    "normal": 3.3306690738754696e-16,
+    "sharp": 0.0,
+    "origin": 3.637978807091713e-12,
+    "direction": 3.3306690738754696e-16
+  },
+  "frames": {
+    "old": {
+      "unique_blocks": 527,
+      "minimum_old_plan_gap_blocks": 1,
+      "adjacent_to_plan": 16,
+      "closest_pair_voxels": 79.10568152132467,
+      "z_range": [
+        3037.221435546875,
+        14481.16015625
+      ]
+    },
+    "sharp": {
+      "unique_blocks": 527,
+      "minimum_old_plan_gap_blocks": 1,
+      "adjacent_to_plan": 74,
+      "closest_pair_voxels": 79.0351316476195,
+      "z_range": [
+        2968.4933615711893,
+        14451.5238062986
+      ]
+    },
+    "dec": {
+      "unique_blocks": 527,
+      "minimum_old_plan_gap_blocks": 1,
+      "adjacent_to_plan": 70,
+      "closest_pair_voxels": 83.95715615397629,
+      "z_range": [
+        2096.740291947335,
+        14255.844674153861
+      ]
+    }
+  },
+  "odd_source_cubes": 527,
+  "source_256_clearance": 16.052001953125,
+  "A_64_margin": 0.04369777097008409,
+  "C_64_margin": 0.008747911033424316,
+  "min_basis_determinant": 0.9999999999999994,
+  "physical_linear_singular_values": [
+    1.0010485399888205,
+    1.000212640287827,
+    0.9978742144350886
+  ],
+  "nominal_C_per_A": 1.0615554736454111,
+  "projected_C_per_A": [
+    1.0593002024150628,
+    1.0626104548424078
+  ],
+  "maximum_normal_vs_ray_angle_degrees": 0.181116505313158
+}

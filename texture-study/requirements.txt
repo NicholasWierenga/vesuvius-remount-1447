@@ -1,0 +1,11 @@
+# CPython 3.12.16, tested on Windows 11 x64
+numpy==2.5.5
+scipy==1.18.1
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+vc-delta3d==0.3.2
+google-crc32c==1.9.1
+requests==2.34.2
+pillow==13.0.0
+matplotlib==3.11.2
+pytest==9.2.0

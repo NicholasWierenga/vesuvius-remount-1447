@@ -1,0 +1,50 @@
+{
+  "sharp": {
+    "review_cue": true,
+    "display_dev_ranges": false,
+    "checks": {
+      "eval": {
+        "rho": true,
+        "n": true,
+        "tail": true,
+        "frequency": true,
+        "burden": true,
+        "coverage": false,
+        "calibration": true
+      },
+      "reserve": {
+        "rho": true,
+        "n": true,
+        "tail": true,
+        "frequency": true,
+        "burden": true,
+        "coverage": false,
+        "calibration": true
+      }
+    }
+  },
+  "old": {
+    "review_cue": true,
+    "display_dev_ranges": true,
+    "checks": {
+      "eval": {
+        "rho": true,
+        "n": true,
+        "tail": true,
+        "frequency": true,
+        "burden": true,
+        "coverage": true,
+        "calibration": true
+      },
+      "reserve": {
+        "rho": true,
+        "n": true,
+        "tail": true,
+        "frequency": true,
+        "burden": true,
+        "coverage": true,
+        "calibration": true
+      }
+    }
+  }
+}

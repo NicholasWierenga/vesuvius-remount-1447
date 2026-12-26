@@ -1,0 +1,349 @@
+{
+  "upstream_villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "kernel": "vcr::grid::Surface::pointsAt (bicubic, patchNormalFallback=true)",
+  "scope": "Native interpolation and normal evaluation after TIFF decoding in Python. No VC3D or vc_reader file loader.",
+  "validated_output_sha256s": 24,
+  "pillow_output_tiffs": 18,
+  "all_grid_cells": 405699,
+  "all_complete_cells": 286150,
+  "all_interpolation_transfer_error_target_voxels": {
+    "min": 1.0690911953333645e-05,
+    "median": 0.000831662421954856,
+    "p99": 0.002396914413697359,
+    "max": 0.011276334306411728
+  },
+  "all_normal_error_degrees": {
+    "min": 7.811305383077482e-06,
+    "median": 0.00274054048385046,
+    "p99": 0.009646092393966983,
+    "max": 0.10168253352143969
+  },
+  "all_physical_jacobian_determinant": {
+    "min": 0.9927099654658965,
+    "median": 1.0003651504159827,
+    "p99": 1.0112420199702177,
+    "max": 1.0140096097665052
+  },
+  "reversed_normals": 0,
+  "rows": [
+    {
+      "segment": "20250702235910-auto_grown_20250702235910292",
+      "tested_grid_cells": 23828,
+      "complete_cells": 13658,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 4.140429147883014e-05,
+        "median": 0.0008963502010069677,
+        "p99": 0.0025565250121346024,
+        "max": 0.005426207687665412
+      },
+      "native_normal_error_degrees": {
+        "min": 1.861499016370717e-05,
+        "median": 0.002941902157637513,
+        "p99": 0.009597493434154726,
+        "max": 0.018906695883116418
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9936646189156316,
+        "median": 0.9999078025175347,
+        "p99": 1.0110416287311699,
+        "max": 1.012091044057772
+      },
+      "max_cross_tangent_normal_difference_degrees": 6.3136376888191e-06,
+      "center_surface_element_area_min_voxels_squared": [
+        362.5504709260733,
+        411.8466274057275
+      ],
+      "opposing_triangles_yx": []
+    },
+    {
+      "segment": "20250703025628-auto_grown_20250703025628283",
+      "tested_grid_cells": 43248,
+      "complete_cells": 22859,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 2.3311884810822874e-05,
+        "median": 0.0006450245864419408,
+        "p99": 0.002013077483702781,
+        "max": 0.003929776097783418
+      },
+      "native_normal_error_degrees": {
+        "min": 3.077335105774441e-05,
+        "median": 0.002150668705838468,
+        "p99": 0.007506970582189992,
+        "max": 0.01248158175478426
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9942507888869085,
+        "median": 0.9997912121129446,
+        "p99": 1.00914207123637,
+        "max": 1.011232185263559
+      },
+      "max_cross_tangent_normal_difference_degrees": 7.34571289981968e-06,
+      "center_surface_element_area_min_voxels_squared": [
+        352.48762199841593,
+        397.80141824525185
+      ],
+      "opposing_triangles_yx": []
+    },
+    {
+      "segment": "20250703034159-auto_grown_20250703034159599",
+      "tested_grid_cells": 46800,
+      "complete_cells": 25634,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 1.3016310165913988e-05,
+        "median": 0.0006778220452556446,
+        "p99": 0.001906985919093705,
+        "max": 0.004880932395576818
+      },
+      "native_normal_error_degrees": {
+        "min": 7.811305383077482e-06,
+        "median": 0.0023764019099540654,
+        "p99": 0.007869710854994116,
+        "max": 0.01315278890968321
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9939617568308006,
+        "median": 0.9997913709424384,
+        "p99": 1.0106387698755226,
+        "max": 1.0111675247446055
+      },
+      "max_cross_tangent_normal_difference_degrees": 6.980969193780626e-06,
+      "center_surface_element_area_min_voxels_squared": [
+        313.47492977459507,
+        355.4216750493128
+      ],
+      "opposing_triangles_yx": []
+    },
+    {
+      "segment": "20260928183143-w058",
+      "tested_grid_cells": 91884,
+      "complete_cells": 71274,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 2.829498720676361e-05,
+        "median": 0.0008823376994756258,
+        "p99": 0.0024874740727926135,
+        "max": 0.011276334306411728
+      },
+      "native_normal_error_degrees": {
+        "min": 1.5671109022432002e-05,
+        "median": 0.002844057823192762,
+        "p99": 0.010033888630836913,
+        "max": 0.02632584787134883
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9927341342333041,
+        "median": 1.0004978125387534,
+        "p99": 1.011423366328122,
+        "max": 1.0136737560355356
+      },
+      "max_cross_tangent_normal_difference_degrees": 7.341881272355113e-06,
+      "center_surface_element_area_min_voxels_squared": [
+        82.42810716415798,
+        92.73928758505245
+      ],
+      "opposing_triangles_yx": [
+        [
+          103,
+          217
+        ],
+        [
+          203,
+          31
+        ],
+        [
+          213,
+          312
+        ]
+      ]
+    },
+    {
+      "segment": "20260928183144-w060",
+      "tested_grid_cells": 96370,
+      "complete_cells": 74395,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 1.0690911953333645e-05,
+        "median": 0.0008798946622672665,
+        "p99": 0.0024486866309374783,
+        "max": 0.011178411612463246
+      },
+      "native_normal_error_degrees": {
+        "min": 1.4704449600930476e-05,
+        "median": 0.002839576999703878,
+        "p99": 0.009961303789721569,
+        "max": 0.10168253352143969
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9927099654658965,
+        "median": 1.000517153170866,
+        "p99": 1.0114260483462816,
+        "max": 1.0137998940188397
+      },
+      "max_cross_tangent_normal_difference_degrees": 1.728961499782213e-05,
+      "center_surface_element_area_min_voxels_squared": [
+        7.407983538673709,
+        8.276107648191237
+      ],
+      "opposing_triangles_yx": [
+        [
+          19,
+          164
+        ],
+        [
+          20,
+          163
+        ],
+        [
+          21,
+          164
+        ],
+        [
+          22,
+          162
+        ],
+        [
+          22,
+          163
+        ],
+        [
+          22,
+          319
+        ],
+        [
+          23,
+          163
+        ],
+        [
+          23,
+          319
+        ],
+        [
+          24,
+          161
+        ],
+        [
+          24,
+          162
+        ],
+        [
+          25,
+          163
+        ],
+        [
+          26,
+          162
+        ],
+        [
+          27,
+          163
+        ],
+        [
+          28,
+          162
+        ],
+        [
+          29,
+          159
+        ],
+        [
+          29,
+          162
+        ],
+        [
+          30,
+          158
+        ],
+        [
+          37,
+          316
+        ],
+        [
+          38,
+          317
+        ],
+        [
+          40,
+          326
+        ],
+        [
+          41,
+          325
+        ],
+        [
+          210,
+          380
+        ],
+        [
+          212,
+          320
+        ],
+        [
+          216,
+          320
+        ],
+        [
+          219,
+          315
+        ]
+      ]
+    },
+    {
+      "segment": "20260928183145-w062",
+      "tested_grid_cells": 103569,
+      "complete_cells": 78330,
+      "interpolation_then_transfer_vs_reverse_target_voxels": {
+        "min": 2.3231654389936846e-05,
+        "median": 0.0008637642030563987,
+        "p99": 0.002358018805341881,
+        "max": 0.005064592062781647
+      },
+      "native_normal_error_degrees": {
+        "min": 1.7112336463102474e-05,
+        "median": 0.0028505676160236696,
+        "p99": 0.00975974861641656,
+        "max": 0.018654585376186365
+      },
+      "reversed_normals": 0,
+      "physical_jacobian_determinant": {
+        "min": 0.9927233956083852,
+        "median": 1.0005227027948846,
+        "p99": 1.0114167883589102,
+        "max": 1.0140096097665052
+      },
+      "max_cross_tangent_normal_difference_degrees": 7.984432610590863e-06,
+      "center_surface_element_area_min_voxels_squared": [
+        106.89220994636035,
+        120.2318109141791
+      ],
+      "opposing_triangles_yx": [
+        [
+          26,
+          325
+        ],
+        [
+          27,
+          324
+        ],
+        [
+          31,
+          331
+        ],
+        [
+          155,
+          238
+        ],
+        [
+          160,
+          237
+        ],
+        [
+          211,
+          403
+        ]
+      ]
+    }
+  ]
+}

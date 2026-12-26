@@ -1,0 +1,95 @@
+{
+  "villa_revision": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "tested": 527,
+  "native_uv": {
+    "unsupported_ids": [
+      68,
+      222,
+      358,
+      462
+    ],
+    "unsupported_among_accepted": [
+      68,
+      222,
+      358,
+      462
+    ]
+  },
+  "native_pixel": {
+    "unsupported_ids": [
+      68,
+      368,
+      469,
+      490,
+      495,
+      520
+    ],
+    "unsupported_among_accepted": [
+      68,
+      368,
+      490,
+      495,
+      520
+    ]
+  },
+  "distance_C_voxels": {
+    "n": 521,
+    "median": 0.39769308822664784,
+    "p90": 0.5714002712939416,
+    "maximum": 1.3157266283085036
+  },
+  "normal_component_C_voxels": {
+    "n": 521,
+    "median": 0.0006212004992485545,
+    "p90": 0.0019485479373854975,
+    "maximum": 0.008640543829707414
+  },
+  "rounding_shift_C_voxels": {
+    "n": 513,
+    "median": 0.00011527079066564472,
+    "p90": 0.00025404224101555073,
+    "maximum": 0.00046443876059523714
+  },
+  "stored_discrepancy_C_voxels": {
+    "n": 513,
+    "median": 0.20073970089519316,
+    "p90": 0.5181465578554171,
+    "maximum": 1.6340780917568172
+  },
+  "storage_changed_half_voxel_classification": [],
+  "storage_changed_win": [],
+  "examples": [
+    {
+      "id": 68,
+      "status": "ok",
+      "native_uv": false,
+      "native_pixel": false,
+      "pixel_xy": [
+        679,
+        2505
+      ],
+      "stored_shift": -0.3829954973230088,
+      "rounding_shift": 8.327845209277207e-05,
+      "stored_discrepancy": 0.24094946480162865,
+      "half_changed": false,
+      "win_changed": false
+    },
+    {
+      "id": 411,
+      "status": "ok",
+      "native_uv": true,
+      "native_pixel": true,
+      "pixel_xy": [
+        6793,
+        743
+      ],
+      "stored_shift": -0.490599627523572,
+      "rounding_shift": 0.00024535340772713354,
+      "stored_discrepancy": 0.19910481541018277,
+      "half_changed": false,
+      "win_changed": false,
+      "distance": 0.4424404755120601,
+      "normal_component": 0.0010530623457858518
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "format": "tifxyz",
+  "type": "seg",
+  "volume_id": "20261223111419",
+  "scroll": "PHerc1447",
+  "coordinate_level": 0,
+  "scale": [
+    0.04710069444444444,
+    0.04710069444444444
+  ],
+  "uuid": "4f703a1e-7e50-5d9c-adff-a902ceeaecbf",
+  "bbox": [
+    [
+      4206.5966796875,
+      3349.350830078125,
+      2792.25732421875
+    ],
+    [
+      6909.0166015625,
+      6178.458984375,
+      6509.90234375
+    ]
+  ],
+  "scrollphase": {
+    "source_id": "20250521151220",
+    "target_id": "20261223111419",
+    "source_mesh": "20250703034159-on-20250521151220-8.64um.tifxyz",
+    "source_uuid": "output_tifxyz",
+    "source_xyz_sha256": "fe9001d62512915a22f09136aca048965ac5531a817d1ec35a5b77fb60264f64",
+    "target_xyz_sha256": "87cead35048ed4cf02a97d5522acc9f296615f7ab10a05be349eee66a95ad9b8",
+    "transform": "old_to_new",
+    "corrected": true,
+    "level": 0,
+    "grid_yx": [
+      181,
+      261
+    ],
+    "source_scale_xy": [
+      0.05,
+      0.05
+    ],
+    "target_scale_xy": [
+      0.04710069444444444,
+      0.04710069444444444
+    ],
+    "raster": "native",
+    "target_over_source_pitch": 0.9420138888888887,
+    "valid": 26908,
+    "holes": 20333,
+    "masked": 0
+  },
+  "voxel_size_um": 8.139
+}

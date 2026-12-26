@@ -1,0 +1,520 @@
+{
+  "scroll": "PHerc1447",
+  "source_intermediate_target": [
+    "20250521151220",
+    "20261223155235",
+    "20261223111419"
+  ],
+  "voxel_size_um": [
+    8.64,
+    8.64,
+    8.139
+  ],
+  "parameter_file_sha256": "a365cd8d197cea88b0f6e28e57b6d4ee916dcb63b812972df32a11f5f98513e1",
+  "source_bundle_order": [
+    "meta.json",
+    "x.tif",
+    "y.tif",
+    "z.tif"
+  ],
+  "access_date": "2026-12-25",
+  "change": "Transferred level-0 XYZ through the two fitted fields. Preserved grid indices and holes. Adjusted UV scale to target native pitch.",
+  "limits": "Geometry checks only. Sheet membership, CT alignment accuracy and ink readability are not evaluated here.",
+  "data_credit": "Giorgio Angelotti et al., Vesuvius Challenge, CT Scans of Herculaneum Papyri (2026)",
+  "data_citation": "https://scrollprize.org/data#how-to-cite",
+  "data_license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "vc_reader_python_reopened": false,
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "tifffile": "2026.12.12"
+  },
+  "meshes": [
+    {
+      "segment": "20250702235910-auto_grown_20250702235910292",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20250702235910-auto_grown_20250702235910292/mesh/20250702235910-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "8fd2a0eed19680d3fe70ef9025ed79dfae4cffd0f5e625106e94ba6394d6d75f",
+      "output": "meshes/20250702235910-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 14336,
+      "holes": 9802,
+      "output_xyz_sha256": "0dcc946a97159b0d9253be5e9314eacd22b871cddbc00a3c2dc347eab31bbce2",
+      "complete_cells": 13658,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          2628.511962890625,
+          2232.8681640625,
+          11306.8544921875
+        ],
+        [
+          5607.138671875,
+          3289.09814453125,
+          14097.462890625
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          3012.39111328125,
+          5701.41015625,
+          10883.3154296875
+        ],
+        [
+          6178.16162109375,
+          6796.42041015625,
+          13847.8994140625
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 1.1259461762083301e-05,
+        "median": 0.0003128073503257787,
+        "p99": 0.0005387847057324262,
+        "max": 0.0005857629019215337
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 0.0,
+        "median": 5.578493608833098e-08,
+        "p99": 4.575825884825701e-07,
+        "max": 5.431515991857793e-07
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 1.0613641560244615e-05,
+        "median": 0.000294643308281833,
+        "p99": 0.0005074915850516728,
+        "max": 0.0005528337936794985
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9934749163245551,
+        "median": 0.9998530892700427,
+        "p99": 1.0110215057982384,
+        "max": 1.0120914332953885
+      },
+      "physical_singular_range": [
+        0.9940353456030967,
+        1.0107485915651488
+      ],
+      "transported_normal_error_degrees": {
+        "min": 2.2327109219475513e-05,
+        "median": 0.001633681539533546,
+        "p99": 0.005732496705293109,
+        "max": 0.007695273470522726
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 0,
+      "opposing_triangle_pairs_target": 0,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        3163,
+        3439
+      ]
+    },
+    {
+      "segment": "20250703025628-auto_grown_20250703025628283",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20250703025628-auto_grown_20250703025628283/mesh/20250703025628-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "f62df510c15b22879d0f7fde7e23c03bf431523a546eb7556a7ab5817336c0e7",
+      "output": "meshes/20250703025628-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 23834,
+      "holes": 19831,
+      "output_xyz_sha256": "8f765dd083394dbfea39ab6e13795bd99402c6793f58bc3ce99acca79e87f9ed",
+      "complete_cells": 22859,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          2499.520751953125,
+          2692.083984375,
+          3016.423828125
+        ],
+        [
+          6045.98779296875,
+          4751.4453125,
+          6964.19873046875
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          2514.20947265625,
+          4187.19482421875,
+          2074.282470703125
+        ],
+        [
+          6293.8251953125,
+          6333.068359375,
+          6273.33154296875
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 9.120016274718907e-06,
+        "median": 0.00020569998742116683,
+        "p99": 0.00034117748845145085,
+        "max": 0.0004053643787297317
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 4.455595886216866e-12,
+        "median": 2.3496156987528788e-07,
+        "p99": 1.0651336630031713e-06,
+        "max": 1.2951522080441725e-06
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 8.606887726329483e-06,
+        "median": 0.00019366384043884466,
+        "p99": 0.0003213979757670889,
+        "max": 0.0003825044368117496
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9942475608231875,
+        "median": 0.9998015857836777,
+        "p99": 1.0091364630238377,
+        "max": 1.011443132700669
+      },
+      "physical_singular_range": [
+        0.9952110853892455,
+        1.01063352626811
+      ],
+      "transported_normal_error_degrees": {
+        "min": 3.6951587638981465e-06,
+        "median": 0.0011547130831995546,
+        "p99": 0.005028543701968326,
+        "max": 0.007495290243775313
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 0,
+      "opposing_triangle_pairs_target": 0,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        4352,
+        4522
+      ]
+    },
+    {
+      "segment": "20250703034159-auto_grown_20250703034159599",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20250703034159-auto_grown_20250703034159599/mesh/20250703034159-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "352520de344c359f62314f0f412409860fd6a6b724ed3ff266b8e0260b647179",
+      "output": "meshes/20250703034159-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 26908,
+      "holes": 20333,
+      "output_xyz_sha256": "87cead35048ed4cf02a97d5522acc9f296615f7ab10a05be349eee66a95ad9b8",
+      "complete_cells": 25634,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          1922.40966796875,
+          2821.185302734375,
+          3693.2548828125
+        ],
+        [
+          4446.41796875,
+          5507.1015625,
+          7194.19677734375
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          4206.5966796875,
+          3349.350830078125,
+          2792.25732421875
+        ],
+        [
+          6909.0166015625,
+          6178.458984375,
+          6509.90234375
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 8.328360001445637e-06,
+        "median": 0.00022336057587208933,
+        "p99": 0.00035981509384157837,
+        "max": 0.00041381130849008833
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 1.8189894035458565e-12,
+        "median": 2.232202653799944e-07,
+        "p99": 9.657861937289804e-07,
+        "max": 1.168344301177812e-06
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 7.58888809212116e-06,
+        "median": 0.00021032650951295677,
+        "p99": 0.00033881644822757634,
+        "max": 0.00038964543076914105
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9940022242139207,
+        "median": 0.9997698618402284,
+        "p99": 1.0106318773956355,
+        "max": 1.0111561384314538
+      },
+      "physical_singular_range": [
+        0.9943919943434859,
+        1.0108559157168318
+      ],
+      "transported_normal_error_degrees": {
+        "min": 2.5663551295844395e-06,
+        "median": 0.0015847677825116826,
+        "p99": 0.005560635242327117,
+        "max": 0.0074848801538254075
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 0,
+      "opposing_triangle_pairs_target": 0,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        3843,
+        5541
+      ]
+    },
+    {
+      "segment": "20260928183143-w058",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "5033b657874b0091e24c8927f8b7b0b227ae3b50440295b7c0b7ddb3b33189fd",
+      "output": "meshes/20260928183143-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 72034,
+      "holes": 20482,
+      "output_xyz_sha256": "c11e20ebfd712f5c5817f19750a8c4ba0e72c1d4ecfba6c600cd3a955b6d3bc8",
+      "complete_cells": 71274,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          2170.705322265625,
+          2186.465087890625,
+          11004.916015625
+        ],
+        [
+          5485.2587890625,
+          4541.685546875,
+          14497.900390625
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          3141.377685546875,
+          4350.51318359375,
+          10559.640625
+        ],
+        [
+          6657.12939453125,
+          6847.90625,
+          14275.0126953125
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 6.562379233018238e-06,
+        "median": 0.00031583168908945155,
+        "p99": 0.0005384135472161176,
+        "max": 0.0005913466271028896
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 4.547473508864641e-13,
+        "median": 6.18385291814868e-08,
+        "p99": 9.125952222791408e-07,
+        "max": 9.911088822677594e-07
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 6.107019046197678e-06,
+        "median": 0.00029731999234304085,
+        "p99": 0.0005068049612766064,
+        "max": 0.0005574972140076873
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9927560042096124,
+        "median": 1.000480392627615,
+        "p99": 1.0114622773632937,
+        "max": 1.0136497764239945
+      },
+      "physical_singular_range": [
+        0.9931507900625663,
+        1.0115226493641507
+      ],
+      "transported_normal_error_degrees": {
+        "min": 3.7379416193817587e-06,
+        "median": 0.001305355152246961,
+        "p99": 0.005807062259348844,
+        "max": 0.01836109816141287
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 3,
+      "opposing_triangle_pairs_target": 3,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        4862,
+        8577
+      ]
+    },
+    {
+      "segment": "20260928183144-w060",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "c67b0e4d73667e3a4ce4d7bf0da7b3f3f531d66aacaa0adfbf44ced30578ae69",
+      "output": "meshes/20260928183144-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 75181,
+      "holes": 21839,
+      "output_xyz_sha256": "2b3f87f3911e7fa0ea99b962290b61d363ec8bfb27035a7c988c35dda4321e2b",
+      "complete_cells": 74395,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          2149.599609375,
+          2162.91796875,
+          11006.662109375
+        ],
+        [
+          5549.029296875,
+          4589.97509765625,
+          14498.3583984375
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          3073.568603515625,
+          4301.1494140625,
+          10560.9267578125
+        ],
+        [
+          6679.666015625,
+          6873.376953125,
+          14273.908203125
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 7.937567099614357e-06,
+        "median": 0.0003134776288816887,
+        "p99": 0.0005384898638376608,
+        "max": 0.0005893556759761085
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 0.0,
+        "median": 6.272872204957549e-08,
+        "p99": 9.128140063242359e-07,
+        "max": 9.903863876454346e-07
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 7.657190119058574e-06,
+        "median": 0.000295237316626828,
+        "p99": 0.0005068007119229233,
+        "max": 0.000551509952599909
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9927265960000576,
+        "median": 1.0004955939185771,
+        "p99": 1.011419005418031,
+        "max": 1.0138316384566302
+      },
+      "physical_singular_range": [
+        0.9931366752791526,
+        1.0114546427759101
+      ],
+      "transported_normal_error_degrees": {
+        "min": 1.0549520443823837e-05,
+        "median": 0.001288478493434499,
+        "p99": 0.005716149397267725,
+        "max": 0.108396982709958
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 25,
+      "opposing_triangle_pairs_target": 25,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        4904,
+        8917
+      ]
+    },
+    {
+      "segment": "20260928183145-w062",
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/",
+      "source_bundle_sha256": "0c93e95efcccfc6a198b18bb16aeea996ff9c7f694df4b113adca721a2992394",
+      "output": "meshes/20260928183145-on-20261223111419-8.139um.tifxyz",
+      "valid_vertices": 79171,
+      "holes": 25073,
+      "output_xyz_sha256": "03117ca150d342ed8388f7eb1e4fd95091aa9e289061220e08127aa99f6b313e",
+      "complete_cells": 78330,
+      "outside_source_intermediate_target": [
+        0,
+        0,
+        0
+      ],
+      "source_bbox_xyz": [
+        [
+          2076.7275390625,
+          2133.911376953125,
+          11003.6337890625
+        ],
+        [
+          5599.89501953125,
+          4628.6318359375,
+          14497.2314453125
+        ]
+      ],
+      "target_bbox_xyz": [
+        [
+          3019.279052734375,
+          4260.095703125,
+          10558.1630859375
+        ],
+        [
+          6757.31689453125,
+          6903.17236328125,
+          14272.671875
+        ]
+      ],
+      "stored_minus_float64_target_voxels": {
+        "min": 4.7161172279776035e-06,
+        "median": 0.0003144644592112105,
+        "p99": 0.0005380827985760666,
+        "max": 0.0005906662461852156
+      },
+      "float64_roundtrip_source_voxels": {
+        "min": 1.016845989170083e-12,
+        "median": 6.234595075253177e-08,
+        "p99": 9.131025938544401e-07,
+        "max": 9.935608393700846e-07
+      },
+      "stored_roundtrip_source_voxels": {
+        "min": 4.426750330903807e-06,
+        "median": 0.000296049991082112,
+        "p99": 0.0005065089905094317,
+        "max": 0.0005567087496046335
+      },
+      "physical_jacobian_determinant": {
+        "min": 0.9927032026147997,
+        "median": 1.0004961903016902,
+        "p99": 1.0114240943453872,
+        "max": 1.014019367175916
+      },
+      "physical_singular_range": [
+        0.9930992050569643,
+        1.0117003913277811
+      ],
+      "transported_normal_error_degrees": {
+        "min": 4.763740790672555e-06,
+        "median": 0.0012472010925817737,
+        "p99": 0.00550073146888118,
+        "max": 0.011389574560454101
+      },
+      "transported_normal_reversals": 0,
+      "opposing_triangle_pairs_source": 6,
+      "opposing_triangle_pairs_target": 6,
+      "new_opposing_triangle_pairs": 0,
+      "native_raster_yx": [
+        5053,
+        9299
+      ]
+    }
+  ]
+}

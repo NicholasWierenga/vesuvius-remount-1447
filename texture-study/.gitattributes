@@ -1,0 +1,4 @@
+* text=auto eol=lf
+PROTOCOL.md -text
+summary.json -text
+sections.png binary

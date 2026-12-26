@@ -1,0 +1,307 @@
+{
+  "villa_revision": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "channel": "99 keV C",
+  "pitch_um": 8.139,
+  "native_offsets": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "interpolation": "bicubic grid, trilinear CT",
+  "comparisons": [
+    {
+      "site": 0,
+      "segment": "20250702235910-auto_grown_20250702235910292",
+      "vertex_column_row": [
+        120,
+        101
+      ],
+      "nearest_render_pixel_xy": [
+        2547,
+        2144
+      ],
+      "sampled_grid_uv": [
+        119.99937438964844,
+        101.01768493652344
+      ],
+      "vertex_C_xyz": [
+        3831.342529296875,
+        6243.87255859375,
+        12902.1337890625
+      ],
+      "render_pixel_C_xyz": [
+        3831.323974609375,
+        6244.041015625,
+        12902.4638671875
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.37104395482112595,
+      "block_zyx": [
+        201,
+        97,
+        59
+      ],
+      "decoded_block_sha256": "5787e1c4db359e2e9ca6e382128fd4c4d839d0262e5460b3579365491e011a88",
+      "vertex": {
+        "maximum_float_difference": 9.86829400062561e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "3c1ebc5e623cdfb08976f0921db91ae1c5eba03b65fd86593b04eef5b53f2864"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 1.686718314886093e-05,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "1ca172cd1e277278d67dda3998367bf3b8c550c889426c178fde4d620e545612"
+      },
+      "stored_cross_only": null
+    },
+    {
+      "site": 1,
+      "segment": "20250703025628-auto_grown_20250703025628283",
+      "vertex_column_row": [
+        157,
+        28
+      ],
+      "nearest_render_pixel_xy": [
+        3333,
+        594
+      ],
+      "sampled_grid_uv": [
+        157.0155029296875,
+        28.010250091552734
+      ],
+      "vertex_C_xyz": [
+        3660.0810546875,
+        4560.48681640625,
+        2645.388916015625
+      ],
+      "render_pixel_C_xyz": [
+        3659.76904296875,
+        4560.3662109375,
+        2645.60400390625
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.39769308822664784,
+      "block_zyx": [
+        41,
+        71,
+        57
+      ],
+      "decoded_block_sha256": "befddefeb73d43f9acbbc7200716cbf13bcd5a03c5db02ffa1ad430a1dca86ba",
+      "vertex": {
+        "maximum_float_difference": 9.89111140370369e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "07a26bde4d99f3c79844f2f485204ed550be00e8fe87bfe61e65ccec65ff8069"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 2.9155053198337555e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "8584507c043cd8ecc052ba3f63a6399dd3d9b8900eb6d3c2e4f33532293b4cdf"
+      },
+      "stored_cross_only": null
+    },
+    {
+      "site": 2,
+      "segment": "20250703034159-auto_grown_20250703034159599",
+      "vertex_column_row": [
+        140,
+        31
+      ],
+      "nearest_render_pixel_xy": [
+        2972,
+        658
+      ],
+      "sampled_grid_uv": [
+        140.01434326171875,
+        31.01182746887207
+      ],
+      "vertex_C_xyz": [
+        6631.283203125,
+        4657.853515625,
+        3512.984130859375
+      ],
+      "render_pixel_C_xyz": [
+        6631.3759765625,
+        4658.17431640625,
+        3513.197998046875
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.39655923371589386,
+      "block_zyx": [
+        54,
+        72,
+        103
+      ],
+      "decoded_block_sha256": "2189f75b17f046b9804c4ceb6fd7cf5a783cd70c3fae77399bd3a86277364f0e",
+      "vertex": {
+        "maximum_float_difference": 1.6165664419531822e-05,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "103b65e0bcf21b4a935e259bacad308615bd87b1ad5dfc6ef595c5bde0d093e0"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 1.0050483979284763e-05,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "fe473a22c48cfe9b2afacb6410eec6885a64db9c2bc444f2b44c0a8c555a8a41"
+      },
+      "stored_cross_only": null
+    },
+    {
+      "site": 3,
+      "segment": "20260928183143-w058",
+      "vertex_column_row": [
+        294,
+        55
+      ],
+      "nearest_render_pixel_xy": [
+        6241,
+        1167
+      ],
+      "sampled_grid_uv": [
+        293.9876403808594,
+        54.988277435302734
+      ],
+      "vertex_C_xyz": [
+        4549.93701171875,
+        4705.953125,
+        11282.525390625
+      ],
+      "render_pixel_C_xyz": [
+        4549.75830078125,
+        4706.1103515625,
+        11282.2607421875
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.3559446398091798,
+      "block_zyx": [
+        176,
+        73,
+        71
+      ],
+      "decoded_block_sha256": "d4cce968c262b9679abc71857fafe614d4f027ef9752245e0732dcf3b17fedc4",
+      "vertex": {
+        "maximum_float_difference": 4.8782676458358765e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "6ae2b61034371d98cdff6871f02bb1a6d7b82453044c4270c4cffeaade50e52a"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 8.291099220514297e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "9767ffc72c067150d7598150266e218de5bd3c8ed68f8138699c2eb404d7ce11"
+      },
+      "stored_cross_only": null
+    },
+    {
+      "site": 4,
+      "segment": "20260928183144-w060",
+      "vertex_column_row": [
+        262,
+        117
+      ],
+      "nearest_render_pixel_xy": [
+        5562,
+        2483
+      ],
+      "sampled_grid_uv": [
+        261.9991760253906,
+        116.9836654663086
+      ],
+      "vertex_C_xyz": [
+        3674.73583984375,
+        5401.66943359375,
+        12316.314453125
+      ],
+      "render_pixel_C_xyz": [
+        3674.738037109375,
+        5401.591796875,
+        12315.9638671875
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.3590860449074112,
+      "block_zyx": [
+        192,
+        84,
+        57
+      ],
+      "decoded_block_sha256": "62bfd9f7cc1997fd264dba85bc52db336a39a48fa98244713fba5420e4f92b57",
+      "vertex": {
+        "maximum_float_difference": 8.106231689453125e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "78b1ac7ffc0074bde0da62c5fc6888737aa5d81670df888eef112764faa3a24c"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 9.5367431640625e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "5e60310ad00fb42ccd4900882d57ee84bd885c123ef5f8493abe5ac972bbbebd"
+      },
+      "stored_cross_only": null
+    },
+    {
+      "site": 5,
+      "segment": "20260928183145-w062",
+      "vertex_column_row": [
+        237,
+        48
+      ],
+      "nearest_render_pixel_xy": [
+        5031,
+        1019
+      ],
+      "sampled_grid_uv": [
+        236.9924774169922,
+        48.01926040649414
+      ],
+      "vertex_C_xyz": [
+        3429.5166015625,
+        5733.20947265625,
+        10785.5966796875
+      ],
+      "render_pixel_C_xyz": [
+        3429.194091796875,
+        5733.2939453125,
+        10785.8662109375
+      ],
+      "native_vertex_supported": true,
+      "nearest_pixel_supported": true,
+      "distance_to_vertex_C_voxels": 0.4287135095888461,
+      "block_zyx": [
+        168,
+        89,
+        53
+      ],
+      "decoded_block_sha256": "281a0999f577772760e0befe8d940931ef46fd09e0321cd3f0c299c723138495",
+      "vertex": {
+        "maximum_float_difference": 1.4224089682102203e-05,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "f719db436c8deaec3825b3e106e10eba6cb267162638134e2edb0e3155f694d4"
+      },
+      "render_pixel": {
+        "maximum_float_difference": 7.3909759521484375e-06,
+        "samples": 9,
+        "rounded_differences": 0,
+        "uint8_vector_sha256": "584c532fbfdb73bab6825249d4de00bf29e67e5d0cba73aa9db1df1b54c259dc"
+      },
+      "stored_cross_only": null
+    }
+  ]
+}
