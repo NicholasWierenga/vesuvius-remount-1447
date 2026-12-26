@@ -1,0 +1,101 @@
+{
+  "train": {
+    "n": 2268,
+    "accepted": 1513,
+    "reasons": {
+      "ok": 1513,
+      "no_D": 574,
+      "support": 50,
+      "scale": 9,
+      "large": 2,
+      "no_F": 75,
+      "low_cc": 21,
+      "flat": 23,
+      "radius": 1
+    },
+    "frames": {
+      "D": {
+        "attempted": 2268,
+        "read": 2268,
+        "unique": 2268,
+        "minimum_test_gap_blocks": {
+          "eval": 2,
+          "reserve": 2
+        }
+      },
+      "F": {
+        "attempted": 1694,
+        "read": 1694,
+        "unique": 1694,
+        "minimum_test_gap_blocks": {
+          "eval": 2,
+          "reserve": 2
+        }
+      }
+    },
+    "checksums": {
+      "train1": {
+        "fit_rows": "1623aea35f54b74b24dd51e00564fc9138f628ed459804f43516fed0687aff76",
+        "attempted_blocks": "8cf4025c51a9b823b435e19c95e84d6dd496c9d0e09159f744e0eac0b0f3676c"
+      },
+      "train2": {
+        "fit_rows": "a6e3a94c8243c0e878f1907c5ad282934c15165cd409a41f1022a8f14225c18b",
+        "attempted_blocks": "d6777e2bcee8e11fddd1deaca4dfc0331e8448d05b1f0744addc9daa31f1c650"
+      },
+      "train3": {
+        "fit_rows": "55831863e892e715927eaea86c7994f790a77bcc5dcbc5d3a3499f745bed7df2",
+        "attempted_blocks": "261db816b5875b7b7606c872c20cf24c3fa9a05a5e2d6017da71b25cc53bfe5f"
+      },
+      "train4": {
+        "fit_rows": "80aeee68f1aed5a2f7667a4863dbcfb6a87ad967fc95105b6c729bdf9ef8ff7d",
+        "attempted_blocks": "8eb529f694372e85ee4148b2fb18cc0064bcf2f28a070757f599a9d99522cdb7"
+      },
+      "train5": {
+        "fit_rows": "5274cc5a3c1c27371e1a141dc0076344416b36452014f9c15977f07d9e6243a2",
+        "attempted_blocks": "fdf6a582528c5532c8a8dd8499fe5972c538a6e407f717cfdbf33dcfd2c17f44"
+      }
+    }
+  },
+  "dev": {
+    "n": 192,
+    "accepted": 135,
+    "reasons": {
+      "ok": 135,
+      "no_D": 43,
+      "support": 5,
+      "no_F": 6,
+      "flat": 2,
+      "scale": 1
+    },
+    "frames": {
+      "D": {
+        "attempted": 192,
+        "read": 192,
+        "unique": 192,
+        "minimum_test_gap_blocks": {
+          "eval": 2,
+          "reserve": 2
+        }
+      },
+      "F": {
+        "attempted": 149,
+        "read": 149,
+        "unique": 149,
+        "minimum_test_gap_blocks": {
+          "eval": 2,
+          "reserve": 2
+        }
+      }
+    },
+    "checksums": {
+      "dev1": {
+        "fit_rows": "5df66c6b995a8d362ef9397602beed2ce44235d9ac068acd43fe26493c3662d9",
+        "attempted_blocks": "5efeda73dfad242c7d432152d561c323e036c14bf43a2933bcca47faeee0f500"
+      },
+      "dev2": {
+        "fit_rows": "29c1f1d75ccbb31a4b259c57927ac2d594f2cfa7cf90b4b00c6775995b8985b1",
+        "attempted_blocks": "483643d853e44ac147376341b4a27697bb0d53b830ded2a21a5a6fc8af554fd7"
+      }
+    }
+  }
+}

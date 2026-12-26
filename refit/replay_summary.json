@@ -1,0 +1,66 @@
+{
+  "canonical_fit_sha256": "33ecd16b82f2f6486a77d72b8db7afe2f46cbb3e21e16e0f02ac20e9f76e781f",
+  "exact_fit": true,
+  "sorted_footprints_sha256": "f33cddc8a9a2524e0783554b99e4aa85ddedf193cd6cfe48367abfda48678f59",
+  "exact_read_boxes": true,
+  "canonical_footprints_sha256": "c440853a2589ce55ba67614eb85d3fc18f6fca89d4c5f63f8e56eb6ac8fd1527",
+  "native_read_count": {
+    "b": 220,
+    "c": 220
+  },
+  "splits": {
+    "eval": {
+      "fft": {
+        "ok": 319,
+        "boundary_peak": 16,
+        "ambiguous": 1
+      },
+      "attempts": 336,
+      "fft_usable": 319,
+      "published_grid_usable": 334,
+      "grid_usable": 334,
+      "grid_and_fft_usable": 319,
+      "grid_without_fft": 15,
+      "grid": {
+        "ok": 334,
+        "too_few": 2
+      },
+      "decoded_cubes": 672,
+      "original_shared": 227847,
+      "shared": 227845,
+      "changed_grids": 1
+    },
+    "reserve": {
+      "fft": {
+        "ok": 175,
+        "weak_peak": 1,
+        "boundary_peak": 14,
+        "ambiguous": 2
+      },
+      "attempts": 192,
+      "fft_usable": 175,
+      "published_grid_usable": 190,
+      "grid_usable": 190,
+      "grid_and_fft_usable": 175,
+      "grid_without_fft": 15,
+      "grid": {
+        "ok": 190,
+        "too_few": 2
+      },
+      "decoded_cubes": 384,
+      "original_shared": 128538,
+      "shared": 128312,
+      "changed_grids": 3
+    }
+  },
+  "profiles": {
+    "ok": 513,
+    "ambiguous": 1,
+    "boundary": 2,
+    "missing": 3,
+    "source_contrast": 6,
+    "weak": 2
+  },
+  "profile_attempts": 527,
+  "profile_usable": 513
+}

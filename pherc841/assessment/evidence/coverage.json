@@ -1,0 +1,191 @@
+{
+  "eval": {
+    "attempted": 144,
+    "reasons": {
+      "status": {
+        "ok": 95,
+        "empty_block": 38,
+        "boundary_peak": 3,
+        "weak_peak": 2,
+        "ambiguous": 2,
+        "insufficient_texture": 2,
+        "local_disagreement": 2
+      },
+      "grid_status": {
+        "ok": 102,
+        "too_few": 39,
+        "low_contrast": 3
+      },
+      "D_storage": {
+        "stored": 108,
+        "sparse_slot": 35,
+        "sparse_shard": 1
+      },
+      "F_storage": {
+        "stored": 106,
+        "sparse_slot": 24,
+        "sparse_shard": 14
+      },
+      "D_support": {
+        "masked": 106,
+        "empty": 36,
+        "ok": 2
+      },
+      "F2_support": {
+        "masked": 59,
+        "ok": 47,
+        "empty": 38
+      },
+      "grid_D_all": {
+        "ok": 72,
+        "masked": 72
+      },
+      "confirmation_status": {
+        "F_center_masked|F_xp_masked|F_ym_masked|F_zm_masked": 1,
+        "ok": 53,
+        "no_reference": 49,
+        "D_masked": 22,
+        "D_masked|F_center_masked|F_xp_masked|F_yp_masked|F_zp_masked|F_xm_masked|F_ym_masked|F_zm_masked": 2,
+        "D_masked|F_center_masked|F_yp_masked|F_zp_masked|F_xm_masked|F_ym_masked|F_zm_masked": 1,
+        "F_center_low_contrast|F_xp_low_contrast|F_ym_low_contrast|F_zm_low_contrast": 1,
+        "D_masked|F_zp_masked|F_zm_masked": 2,
+        "displaced_better": 6,
+        "F_center_masked|F_xp_masked|F_yp_masked|F_zm_masked": 1,
+        "F_xp_masked|F_yp_masked|F_xm_masked": 1,
+        "D_masked|F_center_masked|F_yp_masked|F_xm_masked|F_ym_masked|F_zm_masked": 1,
+        "F_xp_masked|F_zp_masked|F_xm_masked|F_zm_masked": 1,
+        "weak": 1,
+        "F_zp_masked|F_zm_masked": 2
+      },
+      "official_all": {
+        "masked": 54,
+        "ok": 87,
+        "low_contrast": 3
+      },
+      "atlas_all": {
+        "masked": 54,
+        "ok": 87,
+        "low_contrast": 3
+      },
+      "official_affine_all": {
+        "ok": 90,
+        "masked": 52,
+        "low_contrast": 2
+      },
+      "yuichi_affine_all": {
+        "masked": 52,
+        "ok": 90,
+        "low_contrast": 2
+      },
+      "hagh_affine_all": {
+        "ok": 89,
+        "outside": 1,
+        "masked": 52,
+        "low_contrast": 2
+      },
+      "candidate_all": {
+        "masked": 55,
+        "ok": 86,
+        "low_contrast": 3
+      }
+    },
+    "source_grid_samples": 76453,
+    "common_grid_samples": 76453,
+    "atlas_far": 115,
+    "directional_checks": {
+      "official": true,
+      "atlas": true
+    }
+  },
+  "reserve": {
+    "attempted": 96,
+    "reasons": {
+      "status": {
+        "ok": 67,
+        "empty_block": 23,
+        "insufficient_texture": 2,
+        "local_disagreement": 1,
+        "weak_peak": 1,
+        "ambiguous": 1,
+        "boundary_peak": 1
+      },
+      "grid_status": {
+        "ok": 68,
+        "too_few": 22,
+        "low_contrast": 6
+      },
+      "D_storage": {
+        "stored": 76,
+        "sparse_slot": 20
+      },
+      "F_storage": {
+        "stored": 73,
+        "sparse_slot": 16,
+        "sparse_shard": 7
+      },
+      "D_support": {
+        "masked": 76,
+        "empty": 20
+      },
+      "F2_support": {
+        "masked": 48,
+        "ok": 25,
+        "empty": 23
+      },
+      "grid_D_all": {
+        "ok": 50,
+        "masked": 46
+      },
+      "confirmation_status": {
+        "ok": 41,
+        "D_masked": 16,
+        "displaced_better": 3,
+        "no_reference": 29,
+        "F_xp_masked|F_yp_masked|F_xm_masked|F_ym_masked": 1,
+        "D_masked|F_center_masked|F_xp_masked|F_zp_masked|F_ym_masked": 1,
+        "F_yp_masked|F_zp_masked|F_ym_masked|F_zm_masked": 1,
+        "F_center_low_contrast|F_xp_low_contrast|F_yp_low_contrast|F_zp_low_contrast|F_xm_low_contrast|F_ym_low_contrast|F_zm_low_contrast": 1,
+        "F_center_masked|F_xp_masked|F_zp_masked|F_xm_masked|F_ym_masked": 1,
+        "D_masked|F_xp_masked|F_xm_masked": 1,
+        "D_masked|F_yp_masked|F_ym_masked": 1
+      },
+      "official_all": {
+        "ok": 65,
+        "masked": 29,
+        "low_contrast": 2
+      },
+      "atlas_all": {
+        "ok": 64,
+        "masked": 30,
+        "low_contrast": 2
+      },
+      "official_affine_all": {
+        "ok": 63,
+        "masked": 31,
+        "low_contrast": 2
+      },
+      "yuichi_affine_all": {
+        "ok": 65,
+        "masked": 29,
+        "low_contrast": 2
+      },
+      "hagh_affine_all": {
+        "ok": 66,
+        "masked": 28,
+        "low_contrast": 2
+      },
+      "candidate_all": {
+        "ok": 63,
+        "masked": 31,
+        "low_contrast": 2
+      }
+    },
+    "source_grid_samples": 53278,
+    "common_grid_samples": 53278,
+    "atlas_far": 76,
+    "directional_checks": {
+      "official": true,
+      "atlas": true
+    }
+  }
+}

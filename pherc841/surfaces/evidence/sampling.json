@@ -1,0 +1,47 @@
+{
+  "20260220213127-w00": {
+    "nodes": 36829,
+    "source_holes": 13389,
+    "f0_excluded": 536,
+    "further_f2_excluded": 4,
+    "centers": 36289,
+    "stencil": 35703,
+    "d_pool": 5147,
+    "d_role": 5147,
+    "f_role": 4372,
+    "d_margin": 746,
+    "f_margin": 98,
+    "full_lag": 84,
+    "selected": 34
+  },
+  "20260220214732-auto_grown_20260220144552896": {
+    "nodes": 37027,
+    "source_holes": 17725,
+    "f0_excluded": 568,
+    "further_f2_excluded": 4,
+    "centers": 36455,
+    "stencil": 35847,
+    "d_pool": 5212,
+    "d_role": 5212,
+    "f_role": 4480,
+    "d_margin": 753,
+    "f_margin": 109,
+    "full_lag": 92,
+    "selected": 35
+  },
+  "20260221022814-auto_grown_20260220174252405": {
+    "nodes": 34875,
+    "source_holes": 11185,
+    "f0_excluded": 0,
+    "further_f2_excluded": 0,
+    "centers": 34875,
+    "stencil": 34175,
+    "d_pool": 4379,
+    "d_role": 4379,
+    "f_role": 3694,
+    "d_margin": 664,
+    "f_margin": 106,
+    "full_lag": 94,
+    "selected": 28
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "byte_identical": true,
+  "grids": {
+    "coeff-x": {
+      "sha256": "efe0e054565f63c9d0be2a4faebc904078fcd780330ce6f2631a2f6f5d4d2c8b",
+      "max_error": 0.0
+    },
+    "coeff-y": {
+      "sha256": "bbbdfd07dcc8b128a01898ee0007637cc537190664ea154fc58c6371fc24ce2e",
+      "max_error": 0.0
+    },
+    "coeff-z": {
+      "sha256": "8732ef1ee02817e2224428e3584260f94470147ba00b3dfb280c7c799c298328",
+      "max_error": 0.0
+    },
+    "support": {
+      "sha256": "86591a21d56006ad6e90a2e338c25085e9e36defcac2b93b688119db87bb6d11",
+      "max_error": 0.0
+    }
+  }
+}

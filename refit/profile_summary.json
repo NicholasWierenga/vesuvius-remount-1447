@@ -1,0 +1,457 @@
+{
+  "study": "PHerc1447",
+  "sites_sha256": "7dddd319b228cd96dcb20c2a022ea58e7b6327fdf3c912c58fc969e3bc2e1cd5",
+  "accepted_ids_sha256": "95020c55202d8a23715006cf22d6678b5e554e5d51ab03db6ae0364c2f0e9bc5",
+  "units": "99 keV target voxels, one-dimensional normal residual magnitude",
+  "sign": "Direct scroll-relink refit minus the indicated Remount route. Positive favors Remount.",
+  "threshold": "Strictly above 0.5 voxel. Recovered and introduced denote changes in that state.",
+  "limits": "Retrospective within-scroll sensitivity. No adjustment for multiple comparisons. No control for sheet identity or tangential displacement.",
+  "all": {
+    "attempted": 527,
+    "usable": 513,
+    "failed": 14,
+    "methods": {
+      "refit": {
+        "median": 0.2378310341719423,
+        "p90": 0.6601883628362137,
+        "maximum": 1.888336077955139,
+        "above_half": 106
+      },
+      "A5hybrid": {
+        "median": 0.18766141911454806,
+        "p90": 0.5085096639750908,
+        "maximum": 1.5546436587427648,
+        "above_half": 56
+      },
+      "A5route": {
+        "median": 0.20050919809113077,
+        "p90": 0.518021487343705,
+        "maximum": 1.634327130429464,
+        "above_half": 60
+      }
+    },
+    "refit_minus": {
+      "A5hybrid": {
+        "median_gain": 0.0491378720384783,
+        "mean_gain": 0.06018644854280489,
+        "better": 305,
+        "ties": 0,
+        "worse": 208,
+        "worst_gain": -0.4880222363792063,
+        "median_loss_among_worse": 0.11429187705377783,
+        "recovered": 61,
+        "introduced": 11,
+        "both_above": 45,
+        "both_at_most": 396,
+        "above_half_fraction_reduction": 0.09746588693957114
+      },
+      "A5route": {
+        "median_gain": 0.055164445160811426,
+        "mean_gain": 0.06187023418056977,
+        "better": 308,
+        "ties": 0,
+        "worse": 205,
+        "worst_gain": -0.6264170842192305,
+        "median_loss_among_worse": 0.11263539024591435,
+        "recovered": 66,
+        "introduced": 20,
+        "both_above": 40,
+        "both_at_most": 387,
+        "above_half_fraction_reduction": 0.08966861598440545
+      }
+    }
+  },
+  "per_mesh": {
+    "20250702235910-auto_grown_20250702235910292": {
+      "attempted": 42,
+      "usable": 42,
+      "failed": 0,
+      "methods": {
+        "refit": {
+          "median": 0.182631962726545,
+          "p90": 0.42509912870212624,
+          "maximum": 0.6896398691471202,
+          "above_half": 2
+        },
+        "A5hybrid": {
+          "median": 0.13635283229746345,
+          "p90": 0.33459682229834187,
+          "maximum": 0.51862843375215,
+          "above_half": 1
+        },
+        "A5route": {
+          "median": 0.14280068440020488,
+          "p90": 0.363632693276691,
+          "maximum": 0.5613088682373218,
+          "above_half": 2
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.04014603147323004,
+          "mean_gain": 0.0570322160792131,
+          "better": 24,
+          "ties": 0,
+          "worse": 18,
+          "worst_gain": -0.17476217595785856,
+          "median_loss_among_worse": 0.09411759629151743,
+          "recovered": 2,
+          "introduced": 1,
+          "both_above": 0,
+          "both_at_most": 39,
+          "above_half_fraction_reduction": 0.023809523809523808
+        },
+        "A5route": {
+          "median_gain": 0.07853757599816279,
+          "mean_gain": 0.04566027071191327,
+          "better": 27,
+          "ties": 0,
+          "worse": 15,
+          "worst_gain": -0.31559615949945435,
+          "median_loss_among_worse": 0.1370973317135738,
+          "recovered": 2,
+          "introduced": 2,
+          "both_above": 0,
+          "both_at_most": 38,
+          "above_half_fraction_reduction": 0.0
+        }
+      }
+    },
+    "20250703025628-auto_grown_20250703025628283": {
+      "attempted": 102,
+      "usable": 102,
+      "failed": 0,
+      "methods": {
+        "refit": {
+          "median": 0.254285105440736,
+          "p90": 0.6180631248320686,
+          "maximum": 1.0918967209512411,
+          "above_half": 20
+        },
+        "A5hybrid": {
+          "median": 0.2146668709742508,
+          "p90": 0.5026057253128124,
+          "maximum": 1.1236689782246339,
+          "above_half": 12
+        },
+        "A5route": {
+          "median": 0.2341108921472923,
+          "p90": 0.510564959114823,
+          "maximum": 1.159837738564757,
+          "above_half": 12
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.013001715466465898,
+          "mean_gain": 0.046364608811281655,
+          "better": 52,
+          "ties": 0,
+          "worse": 50,
+          "worst_gain": -0.32462242635084865,
+          "median_loss_among_worse": 0.1324982276092454,
+          "recovered": 11,
+          "introduced": 3,
+          "both_above": 9,
+          "both_at_most": 79,
+          "above_half_fraction_reduction": 0.0784313725490196
+        },
+        "A5route": {
+          "median_gain": 0.029572540708542358,
+          "mean_gain": 0.04402255810389918,
+          "better": 55,
+          "ties": 0,
+          "worse": 47,
+          "worst_gain": -0.44022409206733276,
+          "median_loss_among_worse": 0.1346669078613252,
+          "recovered": 11,
+          "introduced": 3,
+          "both_above": 9,
+          "both_at_most": 79,
+          "above_half_fraction_reduction": 0.0784313725490196
+        }
+      }
+    },
+    "20250703034159-auto_grown_20250703034159599": {
+      "attempted": 106,
+      "usable": 104,
+      "failed": 2,
+      "methods": {
+        "refit": {
+          "median": 0.2616868819560382,
+          "p90": 0.5741832185372331,
+          "maximum": 1.1322310312406598,
+          "above_half": 18
+        },
+        "A5hybrid": {
+          "median": 0.19783888726858237,
+          "p90": 0.45980970018892053,
+          "maximum": 0.8627576600270093,
+          "above_half": 8
+        },
+        "A5route": {
+          "median": 0.19907202946905359,
+          "p90": 0.4701698660920999,
+          "maximum": 0.6610043467381653,
+          "above_half": 10
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.029353811242932668,
+          "mean_gain": 0.05459657175414233,
+          "better": 56,
+          "ties": 0,
+          "worse": 48,
+          "worst_gain": -0.31696515603268305,
+          "median_loss_among_worse": 0.09518637458863562,
+          "recovered": 12,
+          "introduced": 2,
+          "both_above": 6,
+          "both_at_most": 84,
+          "above_half_fraction_reduction": 0.09615384615384615
+        },
+        "A5route": {
+          "median_gain": 0.05925443536998568,
+          "mean_gain": 0.0583107355588135,
+          "better": 62,
+          "ties": 0,
+          "worse": 42,
+          "worst_gain": -0.45487581257123844,
+          "median_loss_among_worse": 0.09881334878806719,
+          "recovered": 13,
+          "introduced": 5,
+          "both_above": 5,
+          "both_at_most": 81,
+          "above_half_fraction_reduction": 0.07692307692307691
+        }
+      }
+    },
+    "20260928183143-w058": {
+      "attempted": 98,
+      "usable": 93,
+      "failed": 5,
+      "methods": {
+        "refit": {
+          "median": 0.2262818349543142,
+          "p90": 0.69145613606198,
+          "maximum": 1.888336077955139,
+          "above_half": 20
+        },
+        "A5hybrid": {
+          "median": 0.15730466901554213,
+          "p90": 0.436340787147786,
+          "maximum": 1.5546436587427648,
+          "above_half": 7
+        },
+        "A5route": {
+          "median": 0.16021838549008888,
+          "p90": 0.43158081150831934,
+          "maximum": 1.634327130429464,
+          "above_half": 7
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.06515350571810696,
+          "mean_gain": 0.08755269985999707,
+          "better": 64,
+          "ties": 0,
+          "worse": 29,
+          "worst_gain": -0.4880222363792063,
+          "median_loss_among_worse": 0.06896921858524058,
+          "recovered": 13,
+          "introduced": 0,
+          "both_above": 7,
+          "both_at_most": 73,
+          "above_half_fraction_reduction": 0.13978494623655913
+        },
+        "A5route": {
+          "median_gain": 0.07766664856735139,
+          "mean_gain": 0.08982396574656676,
+          "better": 59,
+          "ties": 0,
+          "worse": 34,
+          "worst_gain": -0.6264170842192305,
+          "median_loss_among_worse": 0.06141794533985849,
+          "recovered": 14,
+          "introduced": 1,
+          "both_above": 6,
+          "both_at_most": 72,
+          "above_half_fraction_reduction": 0.13978494623655913
+        }
+      }
+    },
+    "20260928183144-w060": {
+      "attempted": 87,
+      "usable": 85,
+      "failed": 2,
+      "methods": {
+        "refit": {
+          "median": 0.292401577274083,
+          "p90": 0.7983676937140479,
+          "maximum": 1.5554408918818812,
+          "above_half": 27
+        },
+        "A5hybrid": {
+          "median": 0.2398493612952874,
+          "p90": 0.743024433758511,
+          "maximum": 1.4322153823789066,
+          "above_half": 17
+        },
+        "A5route": {
+          "median": 0.26075338699000283,
+          "p90": 0.7227910071748906,
+          "maximum": 1.5469966525319574,
+          "above_half": 16
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.0491378720384783,
+          "mean_gain": 0.04913596700450368,
+          "better": 52,
+          "ties": 0,
+          "worse": 33,
+          "worst_gain": -0.34569491560082033,
+          "median_loss_among_worse": 0.12319347283347565,
+          "recovered": 12,
+          "introduced": 2,
+          "both_above": 15,
+          "both_at_most": 56,
+          "above_half_fraction_reduction": 0.11764705882352938
+        },
+        "A5route": {
+          "median_gain": 0.05315717763182737,
+          "mean_gain": 0.05440575239835635,
+          "better": 51,
+          "ties": 0,
+          "worse": 34,
+          "worst_gain": -0.39347261901007746,
+          "median_loss_among_worse": 0.12955382494454226,
+          "recovered": 14,
+          "introduced": 3,
+          "both_above": 13,
+          "both_at_most": 55,
+          "above_half_fraction_reduction": 0.12941176470588234
+        }
+      }
+    },
+    "20260928183145-w062": {
+      "attempted": 92,
+      "usable": 87,
+      "failed": 5,
+      "methods": {
+        "refit": {
+          "median": 0.22813443913558829,
+          "p90": 0.7503140418966366,
+          "maximum": 1.0754411549015073,
+          "above_half": 19
+        },
+        "A5hybrid": {
+          "median": 0.17800769342732442,
+          "p90": 0.6221343667853707,
+          "maximum": 0.9608402646273728,
+          "above_half": 11
+        },
+        "A5route": {
+          "median": 0.1704322465897246,
+          "p90": 0.5375215183419292,
+          "maximum": 0.7736638518447517,
+          "above_half": 13
+        }
+      },
+      "refit_minus": {
+        "A5hybrid": {
+          "median_gain": 0.054823371697107326,
+          "mean_gain": 0.06613911705273427,
+          "better": 57,
+          "ties": 0,
+          "worse": 30,
+          "worst_gain": -0.46023944097616026,
+          "median_loss_among_worse": 0.13432866503975827,
+          "recovered": 11,
+          "introduced": 3,
+          "both_above": 8,
+          "both_at_most": 65,
+          "above_half_fraction_reduction": 0.09195402298850575
+        },
+        "A5route": {
+          "median_gain": 0.0611782878056128,
+          "mean_gain": 0.07228693760605308,
+          "better": 54,
+          "ties": 0,
+          "worse": 33,
+          "worst_gain": -0.5341758956608557,
+          "median_loss_among_worse": 0.10871107862856691,
+          "recovered": 12,
+          "introduced": 6,
+          "both_above": 7,
+          "both_at_most": 62,
+          "above_half_fraction_reduction": 0.06896551724137931
+        }
+      }
+    }
+  },
+  "resampling": {
+    "seed": 1447,
+    "draws": 10000,
+    "estimator": "Pooled paired site median and net fraction reduction. Resample global source XYZ cubes, 95% marginal percentile intervals.",
+    "grids": {
+      "256": {
+        "cells": 513,
+        "shared_across_meshes": 0,
+        "max_sites_per_cell": 1,
+        "intervals": {
+          "A5hybrid": {
+            "median_gain": [
+              0.03113412757576675,
+              0.06819054750585157
+            ],
+            "above_half_fraction_reduction": [
+              0.06627680311890838,
+              0.1286549707602339
+            ]
+          },
+          "A5route": {
+            "median_gain": [
+              0.029625090640508694,
+              0.07970483052970229
+            ],
+            "above_half_fraction_reduction": [
+              0.05458089668615984,
+              0.12475633528265107
+            ]
+          }
+        }
+      },
+      "512": {
+        "cells": 276,
+        "shared_across_meshes": 81,
+        "max_sites_per_cell": 4,
+        "intervals": {
+          "A5hybrid": {
+            "median_gain": [
+              0.03113412757576675,
+              0.06819054750585157
+            ],
+            "above_half_fraction_reduction": [
+              0.06692913385826772,
+              0.12890625
+            ]
+          },
+          "A5route": {
+            "median_gain": [
+              0.029625090640508694,
+              0.07865481898446548
+            ],
+            "above_half_fraction_reduction": [
+              0.05702647657841141,
+              0.12401574803149606
+            ]
+          }
+        }
+      }
+    }
+  }
+}

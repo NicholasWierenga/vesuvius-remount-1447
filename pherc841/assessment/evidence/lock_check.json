@@ -1,0 +1,40 @@
+{
+  "lock": "fa7045475097329b1b2b4a10f81f0948be517d5f863bf6fa86bd7b61b0f3d357",
+  "model": "be2e0412418462a0afc32d89ccec23d8dd115a5f0fe1d10344e8b32ce252ef5e",
+  "entry_point": "2ab2900a77d580d975d58c578fd7109fad802bba7404e203b5e3e37c8946ba69",
+  "ledger": "8ac7ee3ece9ee716dd978ca2c27b24a3c5d240ac5bc1e0cd940c285bcd883401",
+  "source_files": 40,
+  "input_records": 64,
+  "total_unique_blocks": 4303,
+  "total_reads": 13861,
+  "access": {
+    "train_D": {
+      "n": 2268,
+      "minimum_gap": {
+        "eval": 2,
+        "reserve": 2
+      }
+    },
+    "dev_D": {
+      "n": 192,
+      "minimum_gap": {
+        "eval": 2,
+        "reserve": 2
+      }
+    },
+    "train_F": {
+      "n": 1694,
+      "minimum_gap": {
+        "eval": 2,
+        "reserve": 2
+      }
+    },
+    "dev_F": {
+      "n": 149,
+      "minimum_gap": {
+        "eval": 2,
+        "reserve": 2
+      }
+    }
+  }
+}

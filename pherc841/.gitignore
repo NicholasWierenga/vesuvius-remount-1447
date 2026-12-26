@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+/cache/
+/prior.json
+/.venv/
+/.env
+*.npz
+*.npy
+*.bin
+*.tif
+*.tiff
+*.zarr/
+*.tifxyz/

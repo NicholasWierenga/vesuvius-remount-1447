@@ -1,0 +1,63 @@
+{
+  "arrays": {
+    "coeff-x": {
+      "bytes": 2385355,
+      "file": "coeff-x.json",
+      "sha256": "efe0e054565f63c9d0be2a4faebc904078fcd780330ce6f2631a2f6f5d4d2c8b",
+      "shape": [
+        49,
+        49,
+        47
+      ]
+    },
+    "coeff-y": {
+      "bytes": 2377491,
+      "file": "coeff-y.json",
+      "sha256": "bbbdfd07dcc8b128a01898ee0007637cc537190664ea154fc58c6371fc24ce2e",
+      "shape": [
+        49,
+        49,
+        47
+      ]
+    },
+    "coeff-z": {
+      "bytes": 2304056,
+      "file": "coeff-z.json",
+      "sha256": "8732ef1ee02817e2224428e3584260f94470147ba00b3dfb280c7c799c298328",
+      "shape": [
+        49,
+        49,
+        47
+      ]
+    },
+    "support": {
+      "bytes": 1272020,
+      "file": "support.json",
+      "sha256": "86591a21d56006ad6e90a2e338c25085e9e36defcac2b93b688119db87bb6d11",
+      "shape": [
+        58,
+        57,
+        55
+      ]
+    }
+  },
+  "axes": "XYZ",
+  "cap": 3.0,
+  "format": "PHerc0841.full-r2-d0-grids.1",
+  "max_gradient": 0.25,
+  "offset": [
+    3,
+    7,
+    111
+  ],
+  "origin": [
+    -3,
+    -1,
+    69
+  ],
+  "prior_record_sha256": "61f199e32bb71b71d916aeb11e4281e347e9ea2a96e29bf8d89dd97ed0f1a323",
+  "shrink": 1.0,
+  "spacing": 160.0,
+  "step": 106.66666666666667,
+  "units": "D0 voxels"
+}

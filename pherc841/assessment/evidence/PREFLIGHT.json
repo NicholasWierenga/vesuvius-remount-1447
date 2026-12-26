@@ -1,0 +1,42 @@
+{
+  "synthetic": {
+    "known_F2_lag": [
+      1.25,
+      -2.35,
+      0.65
+    ],
+    "measured_F2_lag": [
+      1.2630937237762347,
+      -2.3727219004903093,
+      0.6311472077590263
+    ],
+    "synthetic_lag_discrepancy": 0.03229795875130759,
+    "common_mask_r": 1.0,
+    "common_mask_complete": false,
+    "corner_tests": 6
+  },
+  "numerical": {
+    "official_D_to_F": 7.275957614183426e-12,
+    "official_F_to_D": 1.8189894035458565e-12,
+    "atlas_D_to_F": 7.275957614183426e-12,
+    "atlas_F_to_D": 4.547473508864641e-13
+  },
+  "geometry": {
+    "eval": {
+      "D_verified_blocks": 144,
+      "F_verified_blocks": 144
+    },
+    "reserve": {
+      "D_verified_blocks": 96,
+      "F_verified_blocks": 96
+    },
+    "D_eval_reserve_min_block_steps": 3.0,
+    "F_eval_reserve_min_block_steps": 3.0
+  },
+  "dev": {
+    "reference_complete": 1,
+    "grid_complete": 16,
+    "both_primary": 21,
+    "both_complete": 1
+  }
+}

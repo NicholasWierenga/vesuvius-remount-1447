@@ -1,0 +1,33 @@
+# PHerc. 841 sources and permitted use
+
+## Acquisitions and derived material
+
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge, 2026. [Dataset citation](https://github.com/ScrollPrize/open-data#citation) · [Data credits](https://scrollprize.org/data#how-to-cite) · [PHerc. 841 catalogue](https://scrollprize.org/data_browser/PHerc0841)
+
+PHerc. 841 is held by the Biblioteca Nazionale di Napoli “Vittorio Emanuele III”, Officina dei Papiri Ercolanesi. The European Synchrotron Radiation Facility (ESRF), Grenoble, acquired both scans. Credit the library, ESRF, the Vesuvius Challenge, its scanning and reconstruction teams, the original tracing and segmentation contributors and the authors of the comparison records. No endorsement is implied.
+
+| Working frame | Scan | Volume and selected level | Native pitch | Working pitch | Energy |
+|---|---|---|---:|---:|---:|
+| Survey D0 | 20250719115350 | [20250821151531 L0](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json) | 9.366 µm | 9.366 µm | 113 keV |
+| Zoom F2 | 20250721195912 | [20260319124803 L2](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20260319124803-2.403um-0.2m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/2/zarr.json) | 2.403 µm | 9.612 µm | 77 keV |
+
+Data were accessed on 26 December 2026 UTC from the [open AWS collection](https://registry.opendata.aws/vesuvius-challenge-herculaneum-scrolls/). See the [bucket notice](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/LICENSE.txt) and [challenge disclosure terms](https://scrollprize.org/faq). The CT data and data-derived assessment assets are shared for noncommercial research under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Retain attribution, identify this license and indicate subsequent changes when sharing. Observe the applicable terms for every separately obtained source.
+
+The derived assets include geometric allocations, block indices and hashes, local correspondences, exclusion and support records, numerical tables, distances, correlations, fitted-map comparisons and the summary figure. Changes include selection of disjoint spatial samples, rescaling coordinates, local intensity filtering and interpolation, correspondence measurement, numerical comparisons and statistical aggregation. The chart contains no CT image. No raw volume, external transform file, reviewer metadata, hidden writing, ink prediction or transcription is included. The sibling surface study credits its own source grids and image transformations separately.
+
+## Prior work and comparisons
+
+This study builds on published active registration work. [Johannes Rudolph's dense-correlation pipeline in Villa](https://github.com/ScrollPrize/villa/pull/2505), [ViewsEngineer’s report](https://qiita.com/ViewsEngineer/items/b26d3d75adc65e35e3de) and [Yuichi's earlier Villa submission](https://github.com/ScrollPrize/villa/pull/2374) motivate checks against established automatic alignments and surface transfer. The [upstream coordinate conversion](https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/foundation/volume-registration/pipeline/volreg/cores/dense_correlation.py#L152-L172) defines the half-voxel convention. The implementation here uses an independent Python reader and numerical evaluator.
+
+- **Official R2** uses the full [330-landmark transformation](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/transforms/20260319124803-to-20250821151531-r2/fit/transform.json), separately evaluated inverse deformation and a second affine-only control. Its [holdout](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/transforms/20260319124803-to-20250821151531-r2/holdout.json) supplies clearance points and 43 previously reviewed diagnostic units. The [final review](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/transforms/20260319124803-to-20250821151531-r2/final-review.json) motivated the specimen choice.
+- **ericnyt** supplies a competing [297-landmark atlas and review records](https://github.com/ericnyt/vesuvius-volreg-130-atlas/tree/1cfe2501d32bed079cd22d89124fcf0f7d58a73d/transforms/PHerc0841/20260319124803-to-20250821151531-r2). The complete nonlinear inverse is used. The simple mean of its prediction and R2 is an additional point-only comparison constructed for this assessment.
+- **yuichi916** supplies the [survey and zoom affine](https://github.com/yuichi916/vesuvius-9um-vs-2p4um/blob/8cea1b57ab014e7add46fbbc7784cecab59fcfda/transforms/pherc0841_2p403_to_9p366.json).
+- **hagh04** supplies the [volume-align affine](https://github.com/hagh04/vesuvius-volume-align/blob/bf97380ab6bc77fed0927e3366cf658eac7c8b2b/results/validation/PHerc0841_20260319124803-to-20250821151531.volume_transforms.json). The evaluator selects the declared source and destination volume IDs before inversion.
+
+[prepare841.py](prepare841.py) records exact URLs, revisions and SHA-256 digests. It fetches the six public inputs separately. Their authors retain the rights in the underlying files. The earlier PHerc. 1447 work developed the local reference procedure and drew on the existing [ckchmod remount](https://github.com/ckchmod/pherc1447-rescan/tree/41f68c30369d59a1ebe22be5f2edf26c4bb0a126), [milosontheGIT scroll-relink](https://github.com/milosontheGIT/scroll-relink/tree/8f84ca91150cd7cf9eed69a6edddf4a14f742add), [Andreas Hadjinicolaou's HARMOS](https://github.com/AndreasHad04/vctomo-align/tree/a257f104a8124a20679e09ee5203cf07704103d5) and [vidigoat's Carryover](https://github.com/vidigoat/carryover/tree/51ed521c466ce2a9386875439148a03a86cfe690). Those maps apply to a different specimen. No PHerc. 1447 coefficients, tissue or labels enter the PHerc. 841 fit or scoring.
+
+## Software and contribution
+
+The [MIT license](LICENSE) covers original software and documentation. The data and data-derived materials above retain their separate noncommercial terms. Third-party software and separately obtained materials remain subject to their respective licenses.
+
+Codex AI agents implemented the software, ran the fit and tests, prepared the analysis, and checked the numerical and reproduction records. The fit, point and surface checks were assigned to separate work streams. This is an automated study without independent human review.

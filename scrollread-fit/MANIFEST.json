@@ -1,0 +1,24 @@
+{
+  "scope": "Reproduction source only. No scan data or fitted parameters.",
+  "sha256": {
+    ".gitattributes": "ab6d303f435f674a619adce88af13b2f51a1ef57de07748c1f32e2ab954c95b1",
+    "METHOD.md": "f823d6951f4471c4ed502984e6b9d6225d27631ede7c0a5a248c218068f9125d",
+    "README.md": "9a7b036a0ecf9730cda44b84f84749634933e16ebcba14a26480027cae84c9e9",
+    "READ_FIT.md": "7cf3feadf736a6e4345847a374e055ce5fae228a0fd83b4b646851619e6d15b9",
+    "TRUSTED.md": "61cac8c54891f799b45cee6644e7c477f4e554f9c04343abb9da8e9c3d935d81",
+    "fetch.py": "911cb4da15c6070842716c181bbf52c4c0d4bd25f607fe3a9e7b248f0ba512c4",
+    "fit.py": "a9fd6e60016a856896e9ee54b20413c9f7db61b92a90c9e54ffc117973633d2a",
+    "preflight.json": "ca02b7bcb3ce369fc6fe0d3f9fe264e0c59738e3fb307475b42eda0b8ef7c4c9",
+    "prepare.py": "22d4f0ad0f3a4b32f457d3c85cac2c67565286fe22671877870ea1fd03d0d304",
+    "read_fit.py": "0360bf1bc83f2f88823edff643bc6cfbc29fd2f269353256963aabcde9725834",
+    "requirements.txt": "41c2b041e21eb92dac09863777b6237a50bcfc806dea8bc136c653ee63284f0d",
+    "score_points.py": "ee0a534165862a7e275b8ed3e453ca8d995e84e7b24dab3a6bf5242104705618",
+    "test_fetch.py": "ec4a8f0096e7493ba6a17b3ce71131d09ab15a26e263cba2c441365a3df671b8",
+    "test_prepare.py": "9350f8cadce0377d84852e8aaed86c5d0501c258a7550333302960701ed6335b",
+    "test_read_fit.py": "cf4197f752969be966fb81334f9e86ede9d735f70663e3f624645e56050c85df",
+    "test_score_points.py": "86f318084de71ae76edd9f842465a3294e0a3f9851b247520c9574e3261acce9",
+    "test_trusted.py": "64efcbdcc1e1d82187e9e08946be13c6e65a8d53d595907b17f695cd919f7ac0",
+    "trusted.py": "f4581345bcfc9f1af1f43df6906b37d803785b01e05373794bdeb79bf80a4edc",
+    "verify.py": "52695d498e1b3f40baf51dc6cf70a7d5703a0fe82810b7ce544b927c243f1609"
+  }
+}

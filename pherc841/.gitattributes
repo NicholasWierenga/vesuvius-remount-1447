@@ -1,0 +1,11 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.png binary
+assessment/PLAN.md -text
+assessment/dev_matches.jsonl -text
+assessment/dev_sites.json -text
+assessment/ALLOCATION.json -text
+assessment/evidence/** -text

@@ -6,7 +6,9 @@ The two December volumes have different orientations and voxel sizes. A global r
 
 [Try a crop](USAGE.md) · [Use a mesh](COVERAGE.md) · [Full benchmark](presentation/EVIDENCE.md) · [Methods](METHODS.md) · [Reproduce](REPRODUCE.md) · [Data and rights](DATA.md)
 
-**Already using scroll-relink?** The [optional Python adapter](interop/README.md) lets its existing `segments.carry` function use the supplied B ↔ C field in either direction. It preserves the common UV raster. The adapter uses ZYX as expected by that package and works in memory. It cannot export the cubic field as a radial-spline JSON file.
+**Already using scroll-relink?** Choose between two workflows. The [Python adapter](interop/README.md) uses the supplied Remount field with `segments.carry` in either direction. The [native fitting example](fairfit/README.md) uses the 4,429 correspondences to make a new two-way `transform.json` with scroll-relink's own fitter. Neither operation needs a CT download. They apply different interpolations to the same calibration.
+
+**Starting from an original 116 keV tracing?** The [optional HARMOS route](hybrid/README.md) moves points, surfaces and CT crops through the sharper reconstruction before applying the direct calibration. Use level-zero voxel centers and check the source volume ID. The two 116 keV grids have the same pitch and different coordinates. Keep original point addresses. The [hybrid reverse check](hybrid/REVERSE.md) can refuse a whole batch near the detector axis, where distinct positions can have the same destination.
 
 ![A low-contrast example, a large reduction in registration discrepancy and a case that favors the prior approach, on matched XY sections of PHerc. 1447.](sections/ct_sections.png)
 
@@ -21,6 +23,24 @@ Each row compares the same section of the sharper reconstruction with the remoun
 | C · 99 keV remount | `20261223111419` | 8.139 µm | Destination of either model |
 
 Use **level-zero voxel centers in XYZ**. NumPy and TIFF stacks have ZYX axes. A and B come from the same exposure and still have different coordinates. Keep each volume ID with the data. For inverse point transfer, choose the key for the desired 116 keV frame and supply C's ID as the source.
+
+## What does direct calibration add?
+
+We fitted [scroll-relink](https://github.com/milosontheGIT/scroll-relink/tree/8f84ca91150cd7cf9eed69a6edddf4a14f742add) directly from the sharper reconstruction to the remount with its standard remount settings. The fresh fit used 216 landmarks. The released Remount field uses 4,429. Against the same automated CT matches, Remount was closer at 276 of 319 evaluation locations and 149 of 175 reserve locations. It was farther away at the remaining 43 and 26. These are two calibrations of the same specimen.
+
+![Median and 90th percentile distances to automated CT matches in destination voxels. Direct refit medians were 0.427 and 0.401 against 0.203 and 0.212 with Remount.](refit/compare_routes.png)
+
+**How much comes from the landmarks?** Giving scroll-relink the same 4,429 correspondences lowered its medians to 0.248 and 0.258. Remount's equally weighted fit gave 0.203 and 0.209. The upstream fitter had the better evaluation 90th percentile, 0.615 versus 0.645. A local spline on the same landmarks also performed well. The reusable calibration accounts for much of the gain. [Same-points test](fairfit/README.md) · [Direct refit](refit/README.md) · [Paired uncertainty](refit/HEIGHT_STATS.md)
+
+**Does the difference appear on real surfaces?** Applying HARMOS first in both workflows, average texture correlation increased from 0.7017 with the direct refit to 0.7149 with Remount. Of 1,536 locations, 1,042 improved and 494 worsened. These image comparisons cannot certify a physical sheet match or show that more ink is readable. [Six-grid comparison](refit/TEXTURE.md) · [Source data and figure attribution](refit/PROVENANCE.md)
+
+The [four fixed CT sections](refit/sections/README.md) show both direct workflows and the native dense fit at identical positions. The dark band at site 915 aligns more closely with either dense map. At 631 the 216-point fit has the highest section correlation, and at 991 the native dense fit beats the released field on both section correlation and 3D distance.
+
+### Starting in A instead of B
+
+We also compared the original A → C route with [scrollread's default second-scan fit](scancheck/README.md). The median discrepancy fell from 0.885 to 0.361 C voxels on evaluation and from 0.850 to 0.344 on reserve. Remount was closer at 292 of 332 and 163 of 186 accepted matches. All 528 raw CT grids retained their common support. In the seven-way comparison, the **strongest median alternative without Remount** was HARMOS followed by the direct scroll-relink refit, at 0.543 and 0.508.
+
+These additional checks reuse the original sites. Excluding every local fitting window at coarser resolutions left only four accepted evaluation sites and seven reserve sites. Results describe these workflows on this specimen. They cannot establish accuracy on entirely unseen tissue. [Calibration overlap](scancheck/EXPOSURE.md) · [Rebuild and compare](scancheck/REPLAY.md)
 
 ## Try one point
 
@@ -67,6 +87,8 @@ For B inputs use `PHerc1447-sharp` and `--source-id 20261223155235`. A mesh dire
 
 The optional [inspection screen](confidence/README.md) flags sparse or inconsistent neighborhoods for closer review. It flagged 22,522 vertices for review and 89 outside its tested range in the supplied grids. It missed the only B reserve case with more than a voxel of discrepancy. A low priority does not certify a point.
 
+The checked reverse point API treats the scan volume as a closed array of voxel centers. Source coordinates must be in bounds. For a disputed inverse estimate within 0.0001 voxel of a face, a projected point must reproduce the input to within 10⁻⁸ C voxel or the transfer refuses the batch. This numerical check does not establish local image support. The [array-face regression cases](tests/test_inverse_faces.py) are outside the region used for calibration.
+
 ## How well do the surfaces line up?
 
 We sampled across the papyrus at **527 vertices on the six source grids**, in blocks separate from calibration. At 513 vertices the CT profiles yielded a usable local match. Of these, the number more than half a voxel away along the local normal fell from **132 to 60**. Twenty previously nearby vertices moved outside the threshold. Using [HARMOS](https://github.com/AndreasHad04/vctomo-align) for A → B and our direct B → C map left 56 outside. This is a one-axis signal test. It cannot detect every kind of placement error.
@@ -77,7 +99,7 @@ We sampled across the papyrus at **527 vertices on the six source grids**, in bl
 
 A [second surface test](texture-study/README.md) compared CT texture in fixed 3D neighborhoods at 1,536 other vertices. There was no search for a better local shift. The average bandpass correlation over six grids was 0.6465 with the prior-map mean, 0.7110 with our two stages and 0.7149 with HARMOS followed by our direct B → C stage. The hybrid scored highest on every grid. Both stronger routes use the new calibration. [Side-by-side sections at six fixed points](texture-study/sections.png).
 
-## What changed on withheld data?
+## Original comparison through existing maps
 
 We measured distance to a separately implemented local FFT match, in 8.139 µm destination voxels. Smaller is better. The comparison averages the full [ckchmod](https://github.com/ckchmod/pherc1447-rescan) and [scroll-relink](https://github.com/milosontheGIT/scroll-relink) remount estimates, after the scroll-relink B → A affine for sharper inputs. This was the strongest fixed route through prior public maps by median discrepancy. It is an additional control beyond the six preselected B routes.
 
@@ -97,5 +119,11 @@ Among accepted B matches, **42 → 9** evaluation points and **22 → 1** reserv
 **The calibration matters.** A 40-neighbor spline on the same new pairs essentially tied the continuous field. Existing HARMOS followed by our direct map did slightly better on median original-frame discrepancy. The value here is reusable direct calibration, fast offline transfer and its evaluation. [Additional controls](METHODS.md#additional-controls).
 
 **Better local CT alignment did not establish better ink detection.** On four annotated regions a fixed Reader v3 gave mean AUROC 0.82214 with scroll-relink and 0.82443 with our route to the remount. The paired interval for the change included zero. The sharper reconstruction via HARMOS scored 0.84598. [Six routes, matched settings and negative results](reader/RESULTS.md). No claim of recovered writing, human validation, organizer endorsement or adoption is made.
+
+## A second scroll exposed a limitation
+
+We fitted a **separate** survey-to-zoom map on PHerc. 841. It reduced the median distance to accepted automated matches against official R2 on both sets. On three actual surface grids, the fine-texture measure fell from 0.66084 to 0.64868 over 93 common sites. The surface improvement criterion failed. An improvement in point alignment alone is insufficient reason to switch a surface workflow.
+
+The [PHerc. 841 study](pherc841/README.md) includes a way to compare both transfers of existing categorical labels with separate validity masks. It has [its own data terms](pherc841/SOURCES.md) and environment. To run it, change directory with `cd pherc841` and follow its instructions. The parent installation and tests cover PHerc. 1447.
 
 [MIT](LICENSE) covers original software. [Data-derived artifacts and images](DATA.md) are for noncommercial use under their source terms. Codex AI agents wrote and tested the software and prepared this report. No human technical review has been performed.

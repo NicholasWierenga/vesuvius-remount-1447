@@ -1,0 +1,30 @@
+{
+  "accepted": 494,
+  "attempted": 528,
+  "available_exclusions": true,
+  "direct_inputs": true,
+  "groups": 26,
+  "reasons": {
+    "eval": {
+      "ambiguous": 1,
+      "boundary_peak": 16,
+      "ok": 319
+    },
+    "reserve": {
+      "ambiguous": 2,
+      "boundary_peak": 14,
+      "ok": 175,
+      "weak_peak": 1
+    }
+  },
+  "splits": {
+    "eval": [
+      336,
+      319
+    ],
+    "reserve": [
+      192,
+      175
+    ]
+  }
+}

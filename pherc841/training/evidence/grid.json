@@ -1,0 +1,110 @@
+{
+  "attempted": 192,
+  "models": [
+    "atlas",
+    "iso",
+    "long",
+    "r2"
+  ],
+  "primary": {
+    "eligible": 137,
+    "rejected": 55,
+    "first_reasons": {
+      "missing_D": 49,
+      "low_std_F:atlas": 6
+    },
+    "all_reasons": {
+      "missing_D": 49,
+      "missing_F": 49,
+      "low_std_F:atlas": 6,
+      "low_std_F:iso": 6,
+      "low_std_F:long": 6,
+      "low_std_F:r2": 6
+    },
+    "eligible_sites": 99822,
+    "scores": {
+      "atlas": {
+        "median_r": 0.8795162931915477,
+        "median_delta_vs_r2": 0.0014223915657848307,
+        "wins": 79,
+        "losses": 58,
+        "ties": 0
+      },
+      "iso": {
+        "median_r": 0.8917502146057975,
+        "median_delta_vs_r2": 0.003199529037815396,
+        "wins": 86,
+        "losses": 51,
+        "ties": 0
+      },
+      "long": {
+        "median_r": 0.8870339680320863,
+        "median_delta_vs_r2": 0.0029234476799232523,
+        "wins": 85,
+        "losses": 52,
+        "ties": 0
+      },
+      "r2": {
+        "median_r": 0.8747532970902395,
+        "median_delta_vs_r2": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 137
+      }
+    }
+  },
+  "positive_corners": {
+    "eligible": 135,
+    "rejected": 57,
+    "first_reasons": {
+      "missing_D": 49,
+      "below_100": 5,
+      "low_std_F:atlas": 3
+    },
+    "all_reasons": {
+      "missing_D": 49,
+      "missing_F": 49,
+      "below_100": 5,
+      "low_std_F:atlas": 3,
+      "low_std_F:iso": 3,
+      "low_std_F:long": 3,
+      "low_std_F:r2": 3
+    },
+    "eligible_sites": 97255,
+    "scores": {
+      "atlas": {
+        "median_r": 0.8852736335190048,
+        "median_delta_vs_r2": 0.0014501912212965262,
+        "wins": 78,
+        "losses": 57,
+        "ties": 0
+      },
+      "iso": {
+        "median_r": 0.8948387642371327,
+        "median_delta_vs_r2": 0.003544954322452054,
+        "wins": 87,
+        "losses": 48,
+        "ties": 0
+      },
+      "long": {
+        "median_r": 0.8921011511925578,
+        "median_delta_vs_r2": 0.002940291747674517,
+        "wins": 86,
+        "losses": 49,
+        "ties": 0
+      },
+      "r2": {
+        "median_r": 0.8789816127740789,
+        "median_delta_vs_r2": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 135
+      }
+    }
+  },
+  "acquisition": {
+    "pair": 143,
+    "no_D": 43,
+    "no_F": 6
+  }
+}

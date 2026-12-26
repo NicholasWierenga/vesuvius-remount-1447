@@ -1,0 +1,11 @@
+# Pair registration, commands, development and replay. CPython 3.12.
+numpy==2.5.5
+scipy==1.18.1
+pytest==9.2.0
+requests==2.34.2
+urllib3==2.8.1
+google-crc32c==1.9.1
+vc-delta3d==0.3.2
+matplotlib==3.11.2
+tifffile==2026.12.12
+zarr==3.5.0

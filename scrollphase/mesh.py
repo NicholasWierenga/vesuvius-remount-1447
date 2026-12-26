@@ -18,6 +18,8 @@ import uuid
 import numpy as np
 import tifffile
 
+from .model import Transfer
+
 
 # PHerc1447 originally distributed these 11 May surfaces in the wrong frame.
 # The November debug surface is broken (ScrollPrize/villa#1964). Check both
@@ -55,6 +57,39 @@ def _check_points(points, shape, label):
         )
 
 
+def _check_inverse_face(model, source, mapped, start):
+    """Resolve near-face inverse uncertainty with a constrained forward check."""
+    limit = np.asarray(model.old_shape[::-1], dtype=np.float64) - 1
+    # Signed distance to the nearest face. Use the field's 1e-4 inverse
+    # tolerance on BOTH sides. The source coordinates have already passed
+    # strict bounds. This tolerance never authorizes a projected result.
+    distance = np.minimum(mapped, limit - mapped).min(axis=1)
+    rows = np.flatnonzero(np.abs(distance) <= 1e-4)
+    if not len(rows):
+        return
+    target = source[rows]
+    trial = np.clip(mapped[rows], 0, limit)
+    for _ in range(10):
+        step = (target - model.old_to_new(trial)) @ model.remount.inv
+        if model.recon is not None:
+            step = step @ model.recon.inv
+        trial = np.clip(trial + step, 0, limit)
+    # If both estimates are strictly inside the array, preserve the original
+    # result. A projected or previously exterior point needs a fresh witness.
+    check = (distance[rows] <= 0) | ((trial == 0) | (trial == limit)).any(axis=1)
+    if not check.any():
+        return
+    rows, trial = rows[check], trial[check]
+    residual = np.linalg.norm(model.old_to_new(trial) - source[rows], axis=1)
+    bad = np.flatnonzero(~np.isfinite(residual) | (residual > 1e-8))
+    if len(bad):
+        raise ValueError(
+            f"target: unverified inverse at array boundary, first at index "
+            f"{start + rows[bad[0]]}. Forward residual exceeds 1e-8 C voxel."
+        )
+    mapped[rows] = trial
+
+
 def transfer_points(model, xyz, *, source_id):
     """Map L0 XYZ point rows in either direction. Reject the batch on any error."""
     if source_id == model.old_id and source_id != model.new_id:
@@ -72,6 +107,8 @@ def transfer_points(model, xyz, *, source_id):
         mapped = np.asarray(transform(block.copy(), corrected=True), dtype=np.float64)
         if mapped.shape != block.shape:
             raise ValueError("Transform changed the number or shape of XYZ points")
+        if source_id == model.new_id and type(model) is Transfer:
+            _check_inverse_face(model, block, mapped, start)
         result[start : start + len(block)] = mapped
     _check_points(result, dst, "target")
     return result

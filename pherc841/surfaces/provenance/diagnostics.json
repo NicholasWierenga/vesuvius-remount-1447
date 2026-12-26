@@ -1,0 +1,77 @@
+{
+  "radius": 160.0,
+  "plateau_atol": 1e-12,
+  "fine_um": 2.403,
+  "support": {
+    "all_survey_vertices": {
+      "n": 108731,
+      "zero": 0,
+      "plateau": 107259,
+      "partial": 1472,
+      "minimum_weight": 0.9815796981880082,
+      "median_weight": 1.0,
+      "movement_um_median": 2.150313678896899,
+      "movement_um_p90": 4.564606408024214,
+      "movement_um_max": 10.084731122215807
+    },
+    "joint_centers": {
+      "n": 107619,
+      "zero": 0,
+      "plateau": 107040,
+      "partial": 579,
+      "minimum_weight": 0.9997542726166039,
+      "median_weight": 1.0,
+      "movement_um_median": 2.1330082995643784,
+      "movement_um_p90": 4.587151260553862,
+      "movement_um_max": 10.084731122215807
+    },
+    "selected": {
+      "n": 97,
+      "zero": 0,
+      "plateau": 96,
+      "partial": 1,
+      "minimum_weight": 0.9999992005271475,
+      "median_weight": 1.0,
+      "movement_um_median": 1.9043343013738019,
+      "movement_um_p90": 4.030308262206062,
+      "movement_um_max": 6.324253956135676
+    },
+    "common": {
+      "n": 93,
+      "zero": 0,
+      "plateau": 92,
+      "partial": 1,
+      "minimum_weight": 0.9999992005271475,
+      "median_weight": 1.0,
+      "movement_um_median": 1.9043343013738019,
+      "movement_um_p90": 3.9448065631162623,
+      "movement_um_max": 6.324253956135676
+    }
+  },
+  "proximity": {
+    "joint_centers": {
+      "n": 107619,
+      "official": 16138,
+      "atlas": 24383,
+      "both": 3911,
+      "either": 36610,
+      "neither": 71009
+    },
+    "selected": {
+      "n": 97,
+      "official": 22,
+      "atlas": 19,
+      "both": 5,
+      "either": 36,
+      "neither": 61
+    },
+    "common": {
+      "n": 93,
+      "official": 20,
+      "atlas": 17,
+      "both": 4,
+      "either": 33,
+      "neither": 60
+    }
+  }
+}

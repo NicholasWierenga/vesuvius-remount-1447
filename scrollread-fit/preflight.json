@@ -1,0 +1,34 @@
+{
+  "catalogs": {
+    "PHerc1447": "a958a877716ad7a523a7ad7f0e31d262f553c5f4c9eb324dc32439e5f6dc28ec"
+  },
+  "files": {
+    "METHOD.md": "f823d6951f4471c4ed502984e6b9d6225d27631ede7c0a5a248c218068f9125d",
+    "fetch.py": "911cb4da15c6070842716c181bbf52c4c0d4bd25f607fe3a9e7b248f0ba512c4",
+    "fit.py": "a9fd6e60016a856896e9ee54b20413c9f7db61b92a90c9e54ffc117973633d2a",
+    "prepare.py": "22d4f0ad0f3a4b32f457d3c85cac2c67565286fe22671877870ea1fd03d0d304",
+    "read_fit.py": "0360bf1bc83f2f88823edff643bc6cfbc29fd2f269353256963aabcde9725834",
+    "requirements.txt": "41c2b041e21eb92dac09863777b6237a50bcfc806dea8bc136c653ee63284f0d",
+    "trusted.py": "f4581345bcfc9f1af1f43df6906b37d803785b01e05373794bdeb79bf80a4edc",
+    "upstream/scrollread/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/scrollread/cli.py": "2ac54a4edddcbd557f2d25692e4ce6a105dcd63cfee054c456ca7b35902b87b9",
+    "upstream/scrollread/move.py": "47a88de265b6a2e0e8204e1db32acdc6d377f3f48bf9d2e1b78126e02e0fa28e",
+    "upstream/scrollread/scan.py": "9672fe84e48db600437b22dea0b75809c42b85e9afeb3724c9e8b4f404a0d8b2",
+    "upstream/scrollread/scrolls.json": "9da0e29660957c64789dfa4f7d48255857d8020b4b732bfe05f7ac25abafae8f",
+    "verify.py": "52695d498e1b3f40baf51dc6cf70a7d5703a0fe82810b7ce544b927c243f1609"
+  },
+  "options": {
+    "apart": [
+      500,
+      400
+    ],
+    "bytes_per_site": 6000000000,
+    "device": "cpu",
+    "finest": 3,
+    "level": 5,
+    "threads": 1,
+    "transport_concurrent": 3
+  },
+  "site": "PHerc1447",
+  "source": "f167a1db886796084370361e2ea4011c3ff731ba"
+}

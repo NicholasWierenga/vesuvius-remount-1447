@@ -1,0 +1,19 @@
+{
+  "manifest_sha256": "80fdf9729ec20fef60b20cc2bb4c89374d1192d1a217e29b175967f1d8492879",
+  "bitwise_equal": true,
+  "raw_json_bytes": {
+    "model.json": 1275,
+    "coeff-x.json": 2385355,
+    "coeff-y.json": 2377491,
+    "coeff-z.json": 2304056,
+    "support.json": 1272020
+  },
+  "total_bytes": 8340197,
+  "deterministic_repack": true,
+  "site_list_present": false,
+  "bulk_d": 34564,
+  "independent_f": 4311,
+  "outside": 12480,
+  "partial": 17581,
+  "full": 4503
+}

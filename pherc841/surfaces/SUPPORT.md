@@ -1,0 +1,7 @@
+# Positive-support sensitivity · pre-score lock
+
+26 December 2026 UTC. No native CT access or surface scores yet. Supervisor disclosed a synthetic failure before this addendum. Constant-valued tissue with a shared zero-mask boundary can give perfect signed correlation and an apparently confident lag. Keep the original profile analysis unchanged for comparability. Separately compare positive-support profiles on identical sites for all methods.
+
+Require zero zero-valued taps of positive trilinear weight at all 297 source D samples and all 297 unshifted target F samples for every included nonlinear method. Interpolation using exact voxel centers does not require zero-weight neighbors. Require the original per-ray de-meaned pooled RMS of at least 3 per signal after this support test. No removal of individual samples and no method-specific common subsets. Also count complete positive tap support across the full 49-lag R2 reference. As a stricter localization sensitivity, require this condition and retain every original lag-quality criterion. Never replace a failed sample or retrain on this evidence.
+
+For the 9 by 17 by 17 texture endpoint also repeat the paired comparisons under identical positive-interpolation-tap support at every sample, recording per-method eligibility, intersection, raw standard deviations of at least 2 and in-plane bandpass dispersion. Preserve the original texture scores separately. Report missing, empty and all-zero D/F blocks and count failed attempts. Surface role only. No results to model fitting.

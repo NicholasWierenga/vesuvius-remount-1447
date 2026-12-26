@@ -1,5 +1,9 @@
 # Sources, attribution and permitted use
 
+For the separate A → C comparison, see the [scrollread reproduction notes](scrollread-fit/README.md), [study notices](scancheck/NOTICE.md) and [image comparison](refit/sections/README.md). Only original scripts and derived evidence are provided for those experiments. External dependency licenses remain in effect.
+
+This page describes the PHerc. 1447 study. The [direct comparison](refit/PROVENANCE.md), [same-landmark analysis](fairfit/REPLAY.md#credits-and-use) and [HARMOS interface](hybrid/NOTICE.md) identify their additional sources. The direct comparison chart summarizes changes to CT alignment and surface texture, derived from the PHerc. 1447 sources below and shared under CC BY-NC 4.0. The [PHerc. 841 material](pherc841/SOURCES.md) comes from a separate pair of acquisitions with separate credits and terms.
+
 Original code and documentation are released under the [MIT License](LICENSE). The reader companion has additional [license notices](reader/NOTICE.md). The code license does not convey rights in datasets, fitted data products or other authors' materials.
 
 ## PHerc. 1447

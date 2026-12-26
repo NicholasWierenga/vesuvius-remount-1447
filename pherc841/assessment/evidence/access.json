@@ -1,0 +1,73 @@
+{
+  "allocation_sha256": "da6fae65448053f71573f36941d6630b7626ebbdcbe1f437c276f3eb4a526aaf",
+  "frames": {
+    "D": {
+      "dev": {
+        "unique_blocks": 216,
+        "xyz_set_sha256": "64ee5e2e03ebc5d272d4b69f31b632b93bcf769366c59888e2c635f3866bb98e"
+      },
+      "eval": {
+        "minimum_block_steps": {
+          "dev": 2,
+          "reserve": 3,
+          "surface": 2,
+          "train": 2
+        },
+        "unique_blocks": 144,
+        "xyz_set_sha256": "d9eebd2356005e8b16e03662f1dcd4c5e9f4bfb586ae95b5d4edc7c110c9a403"
+      },
+      "reserve": {
+        "minimum_block_steps": {
+          "dev": 2,
+          "eval": 3,
+          "surface": 2,
+          "train": 2
+        },
+        "unique_blocks": 96,
+        "xyz_set_sha256": "7835c531a15c644ac43b2ccde84aa8901ca92f2b881e1c7b0b755fde74dea0ab"
+      },
+      "surface": {
+        "unique_blocks": 97,
+        "xyz_set_sha256": "934d3f160863ab5dd31d5ab3b33369b23243c8ab9412b02f0edbe87e1d9caf2f"
+      },
+      "train": {
+        "unique_blocks": 2268,
+        "xyz_set_sha256": "35e290e669ad5dbfa54b3936cf713c03abcecd96708aa64f282e056aa57425e4"
+      }
+    },
+    "F": {
+      "dev": {
+        "unique_blocks": 173,
+        "xyz_set_sha256": "63f2783039f1482fcbf3eebcae4b22c249eb08e65b177bf9a3b000062a5e5092"
+      },
+      "eval": {
+        "minimum_block_steps": {
+          "dev": 2,
+          "reserve": 3,
+          "surface": 2,
+          "train": 2
+        },
+        "unique_blocks": 144,
+        "xyz_set_sha256": "623d6b8c648bc8a291e99ce95575a04e6cc52e3154c235332554f80302c73d33"
+      },
+      "reserve": {
+        "minimum_block_steps": {
+          "dev": 2,
+          "eval": 3,
+          "surface": 2,
+          "train": 2
+        },
+        "unique_blocks": 96,
+        "xyz_set_sha256": "430ece2051e32d9d0818c4cc66d8efa684598d33fdaf3388cc0cf40b6a1e7b69"
+      },
+      "surface": {
+        "unique_blocks": 97,
+        "xyz_set_sha256": "1e59005e7c246740211c9897b1aa779803b09a37e582a60c96ba758ae125ce20"
+      },
+      "train": {
+        "unique_blocks": 1694,
+        "xyz_set_sha256": "fab66d6a9cf9076495a9488a1fa82ca55463646900d8ac256c5e832e6526b41e"
+      }
+    }
+  }
+}

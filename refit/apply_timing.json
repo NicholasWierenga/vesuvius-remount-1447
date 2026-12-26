@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-26T01:36:22.908638+00:00",
+  "cpu": "Intel Core Ultra 9 275HX",
+  "system": "Windows 11",
+  "machine": "AMD64",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "threadpoolctl": "3.8.0",
+  "pools": [
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.34.237.2"
+    },
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.31.dev"
+    }
+  ],
+  "clock": "QueryPerformanceCounter()",
+  "resolution_seconds": 1e-07,
+  "queries": 32768,
+  "xyz_f64_le_sha256": "3314994bfc1903edb3870e2e61b5792503a7d23fb6672a283521d4856ff55107",
+  "warmups_per_method": 1,
+  "order": [
+    [
+      "direct_inverse",
+      "remount"
+    ],
+    [
+      "remount",
+      "direct_inverse"
+    ],
+    [
+      "direct_inverse",
+      "remount"
+    ],
+    [
+      "remount",
+      "direct_inverse"
+    ],
+    [
+      "direct_inverse",
+      "remount"
+    ]
+  ],
+  "nanoseconds": {
+    "direct_inverse": [
+      53721900,
+      49815900,
+      45517600,
+      50620300,
+      49585200
+    ],
+    "remount": [
+      28646700,
+      25605800,
+      24689200,
+      24757000,
+      24687600
+    ]
+  },
+  "milliseconds": {
+    "direct_inverse": {
+      "median": 49.8159,
+      "min": 45.5176,
+      "max": 53.7219
+    },
+    "remount": {
+      "median": 24.757,
+      "min": 24.6876,
+      "max": 28.6467
+    }
+  }
+}

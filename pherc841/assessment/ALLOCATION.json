@@ -1,0 +1,59 @@
+{
+  "plan_sha256": "c56861f7d5cbd47ee98fb0c4be5c4ede2a27725cec2d2148b3349c64fcea5227",
+  "reader_sha256": "54208412fe056a078c3eae29c3672f1b3befb9f32a716049e3eb713c0df64009",
+  "selection_sha256": "2f38771eb714577bda4a3ecbc6419550724de28b704f694d21ee1b103d9e124f",
+  "eval": {
+    "n": 144,
+    "by_band": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "sha256": "0b41950694a047e9adfe16d8187cebe2fcbb448e46a08d88b0f1129c88b29a50"
+  },
+  "reserve": {
+    "n": 96,
+    "by_band": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "sha256": "c9f8ac01209db6d5bfab9ab7cf135c7b1b17ea3ae7f74c0ab3957bb0785905fc"
+  },
+  "dev": {
+    "n": 24,
+    "by_band": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "sha256": "ebdfa34920ded85b9c48ae7a3548c6554b9b6f89863ef40dc53026ac21f61857"
+  }
+}

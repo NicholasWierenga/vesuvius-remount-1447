@@ -1,0 +1,19 @@
+{
+  "attempted": 528,
+  "eligible": 494,
+  "excluded": {
+    "exclude_1_2_8": 122,
+    "exclude_native": 6
+  },
+  "fit_groups": 26,
+  "intervals": 48,
+  "max_independent_delta": {
+    "affine": 3.19113624414058e-11,
+    "bend": 2.8004631946743075e-10,
+    "nearest_B": 0.0,
+    "uniform": 2.707771784571378e-10,
+    "weighted": 2.5771546008357404e-10
+  },
+  "pairs": 96,
+  "scalar_recomputations": 51870
+}

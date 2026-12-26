@@ -2,6 +2,21 @@
 
 Use the project checkout with Python 3.12. The tested system used 64-bit CPython 3.12.16 on Windows. Other platforms can change floating-point arithmetic, companion inference, fonts and compression. The GPU reader is separate from the CPU registration. See [data sources and terms](DATA.md) before retrieving any inputs.
 
+## Additional comparisons
+
+Each study explains its own inputs. Start with the offline checks below. Use separate output directories for each study.
+
+| Task | Instructions |
+|---|---|
+| Compare the standard direct refit and the released map | [Fitting, read overlap, uncertainty and surface scores](refit/REPLAY.md) |
+| View identical XY cuts through the competing maps | [Rebuild the four overlays](refit/sections/README.md) after preparing both direct fits |
+| Compare original-frame transfers with scrollread | [Fit the source map](scrollread-fit/README.md) and then [run the seven-way comparison](scancheck/REPLAY.md#compare-a-fresh-fit-to-the-original-study) |
+| Fit a native scroll-relink transform from the public landmarks | [Offline calibration and same-points comparison](fairfit/REPLAY.md) |
+| Apply HARMOS before Remount | [Optional point, grid and crop workflow](hybrid/README.md) |
+| Check what carried over to a second scroll | [Independent PHerc. 841 study](pherc841/README.md). Run `cd pherc841` first and use a separate environment. |
+
+Run `python refit/compare_routes.py` from this directory to redraw the direct comparison from the included summary tables. To verify the packaged reports without retrieving scans, run `python refit/verify_refit.py` and `python fairfit/audit_fairfit.py`. These checks test the reported values for internal consistency. See each replay for instructions to recompute the measurements.
+
 ## Install and check without CT
 
 In a new virtual environment, run these commands from the checkout root. Keep the checkout as the current directory for all commands below unless otherwise indicated.

@@ -1,0 +1,297 @@
+{
+  "study": "PHerc1447 A to C",
+  "roster_sha256": "ab4baaf2f4511ef0ecb99a5ffa8745847d6f8840e408f366837adffa6333be8b",
+  "height_stats_sha256_lf": "b81e850245b5ed9ce61749793f0828b7fd4b8c15d2ce27923967d217568a87e0",
+  "public_controls_only": true,
+  "splits": {
+    "eval": {
+      "attempted": 336,
+      "fft": {
+        "attempted": 336,
+        "usable": 332,
+        "unusable": 4,
+        "statuses": {
+          "ambiguous": 1,
+          "boundary_peak": 1,
+          "local_disagreement": 1,
+          "ok": 332,
+          "weak_peak": 1
+        },
+        "methods": {
+          "scrollphase": {
+            "median": 0.36095574844485934,
+            "p90": 0.7953483589995703,
+            "maximum": 2.3558754146211993,
+            "above_one": 17,
+            "above_two": 2
+          },
+          "average": {
+            "median": 0.7676370726416495,
+            "p90": 1.5294114465792614,
+            "maximum": 4.234225469419299,
+            "above_one": 106,
+            "above_two": 9
+          },
+          "relink": {
+            "median": 0.8280256837201896,
+            "p90": 1.612856317967749,
+            "maximum": 5.843734706249952,
+            "above_one": 112,
+            "above_two": 12
+          },
+          "ck": {
+            "median": 0.8453286402550593,
+            "p90": 1.781267503514528,
+            "maximum": 3.3127743851437454,
+            "above_one": 126,
+            "above_two": 25
+          }
+        },
+        "comparisons": {},
+        "usable_per_band": [
+          14,
+          14,
+          13,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          13,
+          14,
+          14,
+          14,
+          13,
+          14,
+          14,
+          14,
+          13
+        ]
+      },
+      "grid": {
+        "attempted": 336,
+        "usable": 336,
+        "unusable": 0,
+        "statuses": {
+          "ok": 336
+        },
+        "methods": {
+          "scrollphase": {
+            "median": 0.9190050422846363,
+            "p10": 0.8474298036676364,
+            "minimum": 0.06933265470717027,
+            "mean": 0.9028856579102338
+          },
+          "average": {
+            "median": 0.9006845411217594,
+            "p10": 0.7612846069175601,
+            "minimum": 0.055469523525872436,
+            "mean": 0.8687448349427581
+          },
+          "relink": {
+            "median": 0.8932955695105572,
+            "p10": 0.775417943552183,
+            "minimum": -0.09214245359673275,
+            "mean": 0.8644909524645692
+          },
+          "ck": {
+            "median": 0.8932947814667354,
+            "p10": 0.726633662122036,
+            "minimum": 0.09493405328658198,
+            "mean": 0.8592975708367312
+          }
+        },
+        "comparisons": {},
+        "usable_per_band": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "support": {
+        "source_samples": 244778,
+        "original_four": {
+          "all_coordinates": 244778,
+          "scored_coordinates": 244778,
+          "grid_statuses": {
+            "ok": 336
+          },
+          "scored_without_fft_match": 4
+        }
+      }
+    },
+    "reserve": {
+      "attempted": 192,
+      "fft": {
+        "attempted": 192,
+        "usable": 186,
+        "unusable": 6,
+        "statuses": {
+          "ambiguous": 2,
+          "boundary_peak": 2,
+          "local_disagreement": 1,
+          "ok": 186,
+          "weak_peak": 1
+        },
+        "methods": {
+          "scrollphase": {
+            "median": 0.3442305318827339,
+            "p90": 0.7316166033110665,
+            "maximum": 1.7555900689853192,
+            "above_one": 7,
+            "above_two": 0
+          },
+          "average": {
+            "median": 0.8531635740357231,
+            "p90": 1.425305049812163,
+            "maximum": 2.334585524568828,
+            "above_one": 63,
+            "above_two": 2
+          },
+          "relink": {
+            "median": 0.8924376384941084,
+            "p90": 1.6415145111695362,
+            "maximum": 2.408650745268001,
+            "above_one": 73,
+            "above_two": 5
+          },
+          "ck": {
+            "median": 0.8734038534506936,
+            "p90": 1.6252914799729847,
+            "maximum": 2.8595141984434247,
+            "above_one": 78,
+            "above_two": 6
+          }
+        },
+        "comparisons": {},
+        "usable_per_band": [
+          7,
+          8,
+          6,
+          8,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          7,
+          8,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "grid": {
+        "attempted": 192,
+        "usable": 192,
+        "unusable": 0,
+        "statuses": {
+          "ok": 192
+        },
+        "methods": {
+          "scrollphase": {
+            "median": 0.9244646301859157,
+            "p10": 0.8561982040930552,
+            "minimum": 0.031961554376249104,
+            "mean": 0.9014549268151123
+          },
+          "average": {
+            "median": 0.8949325293493028,
+            "p10": 0.7824927180490668,
+            "minimum": 0.012512681802478585,
+            "mean": 0.8718405212119126
+          },
+          "relink": {
+            "median": 0.8896019484682218,
+            "p10": 0.777339283099671,
+            "minimum": 0.021544148433071484,
+            "mean": 0.866619168746945
+          },
+          "ck": {
+            "median": 0.8923914689918657,
+            "p10": 0.7749716872412039,
+            "minimum": 0.018175764101942986,
+            "mean": 0.8637968998955622
+          }
+        },
+        "comparisons": {},
+        "usable_per_band": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "support": {
+        "source_samples": 139819,
+        "original_four": {
+          "all_coordinates": 139819,
+          "scored_coordinates": 139819,
+          "grid_statuses": {
+            "ok": 192
+          },
+          "scored_without_fft_match": 6
+        }
+      }
+    }
+  },
+  "sensitivity": {}
+}

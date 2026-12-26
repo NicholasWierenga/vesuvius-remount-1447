@@ -1,0 +1,134 @@
+{
+  "side": 32,
+  "repeats": 3,
+  "levels": [
+    {
+      "level": 0,
+      "sites": 32768,
+      "verified_address_slots": 65536,
+      "address_mismatches": 0,
+      "ignored_pass_mismatches": 0,
+      "source_envelope_exact": true,
+      "different_addresses": 14451,
+      "ignored_official": 2461,
+      "ignored_fitted": 2542,
+      "valid_zero_official": 1786,
+      "valid_zero_fitted": 1820,
+      "shared_valid": 29162,
+      "unequal_validity": 2209,
+      "changed_on_common": 12242,
+      "methods": {
+        "separate": {
+          "reads": 2,
+          "voxels": 1458,
+          "wall_ms": 443.695,
+          "wall_range_ms": [
+            429.852,
+            470.791
+          ],
+          "cpu_ms": 437.5,
+          "marker_bytes": 11664
+        },
+        "separate_no_taper": {
+          "reads": 2,
+          "voxels": 1458,
+          "wall_ms": 389.61,
+          "wall_range_ms": [
+            380.644,
+            397.497
+          ],
+          "cpu_ms": 390.625,
+          "marker_bytes": 11664
+        },
+        "pair_direct": {
+          "reads": 1,
+          "voxels": 729,
+          "wall_ms": 390.415,
+          "wall_range_ms": [
+            384.579,
+            451.765
+          ],
+          "cpu_ms": 406.25,
+          "marker_bytes": 5832
+        },
+        "pair_bounded": {
+          "reads": 1,
+          "voxels": 729,
+          "official_fallback": 49,
+          "candidate_fallback": 211,
+          "wall_ms": 25.175,
+          "wall_range_ms": [
+            24.993,
+            25.242
+          ],
+          "cpu_ms": 15.625,
+          "marker_bytes": 5832
+        }
+      }
+    },
+    {
+      "level": 2,
+      "sites": 32768,
+      "verified_address_slots": 65536,
+      "address_mismatches": 0,
+      "ignored_pass_mismatches": 0,
+      "source_envelope_exact": true,
+      "different_addresses": 15344,
+      "ignored_official": 2514,
+      "ignored_fitted": 2517,
+      "valid_zero_official": 1781,
+      "valid_zero_fitted": 1777,
+      "shared_valid": 29074,
+      "unequal_validity": 2357,
+      "changed_on_common": 12987,
+      "methods": {
+        "separate": {
+          "reads": 2,
+          "voxels": 70785,
+          "wall_ms": 451.814,
+          "wall_range_ms": [
+            448.05,
+            614.203
+          ],
+          "cpu_ms": 453.125,
+          "marker_bytes": 566280
+        },
+        "separate_no_taper": {
+          "reads": 2,
+          "voxels": 70785,
+          "wall_ms": 474.314,
+          "wall_range_ms": [
+            404.063,
+            555.53
+          ],
+          "cpu_ms": 453.125,
+          "marker_bytes": 566280
+        },
+        "pair_direct": {
+          "reads": 1,
+          "voxels": 35937,
+          "wall_ms": 503.194,
+          "wall_range_ms": [
+            466.775,
+            526.457
+          ],
+          "cpu_ms": 484.375,
+          "marker_bytes": 287496
+        },
+        "pair_bounded": {
+          "reads": 1,
+          "voxels": 35937,
+          "official_fallback": 163,
+          "candidate_fallback": 289,
+          "wall_ms": 52.575,
+          "wall_range_ms": [
+            43.972,
+            57.415
+          ],
+          "cpu_ms": 46.875,
+          "marker_bytes": 287496
+        }
+      }
+    }
+  ]
+}
